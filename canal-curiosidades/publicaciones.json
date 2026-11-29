@@ -19,16 +19,6 @@
    "url": "https://www.youtube.com/watch?v=jng4auGu0v8"
   },
   {
-   "id": "2026-11-28-lugares-prohibidos",
-   "formato": "short",
-   "titulo": "La isla que NACIÓ en 1963 y que NADIE puede pisar 🌋 #shorts",
-   "publicar": "2026-11-28T13:00:00+01:00",
-   "vidiq_post": "17e4159b-ab0d-4f72-ad75-d04599d1ca6d",
-   "revision": "b8a9703a",
-   "estado": "borrador",
-   "subir_el": "2026-11-28"
-  },
-  {
    "id": "2026-11-27-11-lugares",
    "formato": "video",
    "titulo": "11 LUGARES PROHIBIDOS y EXTRAÑOS del mundo que parecen mentira",
@@ -61,13 +51,23 @@
   },
   {
    "id": "2026-11-28-lugares-prohibidos",
+   "formato": "short",
+   "titulo": "La isla que NACIÓ en 1963 y que NADIE puede pisar 🌋 #shorts",
+   "publicar": "2026-11-29T13:00:00+01:00",
+   "vidiq_post": "17e4159b-ab0d-4f72-ad75-d04599d1ca6d",
+   "revision": "21ce02e8",
+   "estado": "borrador",
+   "subir_el": "2026-11-29"
+  },
+  {
+   "id": "2026-11-28-lugares-prohibidos",
    "formato": "video",
    "titulo": "10 LUGARES PROHIBIDOS que NUNCA podrás visitar",
    "publicar": "2026-11-29T18:00:00+01:00",
    "vidiq_post": "afe49b06-7765-4548-9a84-c3423c197e1a",
    "revision": "0697964e",
    "estado": "borrador",
-   "subir_el": "2026-11-28"
+   "subir_el": "2026-11-29"
   },
   {
    "id": "2026-11-27-s08-baarle",
@@ -76,8 +76,9 @@
    "publicar": "2026-11-29T21:00:00+01:00",
    "vidiq_post": "9b39123b-2305-428e-882a-784a5aba0683",
    "revision": "8264aab5",
-   "estado": "aprobado",
-   "subir_el": "2026-11-29"
+   "estado": "programado",
+   "subir_el": "2026-11-29",
+   "url": "https://www.youtube.com/watch?v=jxBxe8NRfd8"
   },
   {
    "id": "2026-11-27-s01-lanjaron",
