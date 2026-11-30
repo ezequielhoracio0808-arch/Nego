@@ -9,7 +9,7 @@ window.CATALOGO = {
   // Descuento por cantidad: se cuentan TODAS las unidades del pedido (perfumes, decants, fundas, lo que sea),
   // menos los productos con sinDescuento: true (los combos, que ya tienen precio cerrado).
   // Con "desde" productos o más, se descuenta "porcentaje" % a todo el pedido.
-  descuento: { desde: 10, porcentaje: 10 },
+  descuento: { desde: 10, porcentaje: 0 }, // porcentaje 0 = sin descuento por cantidad
 
   categorias: [
     { id: "perfumes", nombre: "Perfumes", bajada: "Árabes, diseñador y nicho", secciones: [

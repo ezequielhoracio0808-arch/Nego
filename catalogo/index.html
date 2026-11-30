@@ -465,7 +465,9 @@ h1, h2, h3 { text-wrap: balance; }
   "use strict";
   var C = window.CATALOGO;
   var P = C.productos, CATS = C.categorias, OPC = C.opciones || {}, NOTAS = C.notas || {};
-  var DESDE = C.descuento.desde, PCT = C.descuento.porcentaje / 100, PCT_TXT = C.descuento.porcentaje + "%";
+  // Sin descuento por cantidad: poner porcentaje 0 en productos.js
+  var SIN_DESC = !(C.descuento && C.descuento.porcentaje);
+  var DESDE = SIN_DESC ? Infinity : C.descuento.desde, PCT = SIN_DESC ? 0 : C.descuento.porcentaje / 100, PCT_TXT = SIN_DESC ? "" : C.descuento.porcentaje + "%";
   var WA = C.whatsapp;
   var BY = {}, CAT = {}, SEC = {};
   P.forEach(function (p) { BY[p.id] = p; });
@@ -577,7 +579,7 @@ h1, h2, h3 { text-wrap: balance; }
     if (p.sinDescuento) return '<div class="price"><b>' + fmt(p.precio) + "</b>" + (p.separado || p.antes ? "<s>" + fmt(p.separado || p.antes) + "</s>" : "") + '</div><p class="hint10">' + (p.separado ? "Ahorrás <b>" + fmt(p.separado - p.precio) + "</b> · precio cerrado" : "Precio cerrado") + "</p>";
     var ref = p.antes || p.precio;
     if (active()) return '<div class="price"><b>' + fmt(disc(p)) + "</b><s>" + fmt(ref) + '</s><span class="off">−' + Math.round((1 - disc(p) / ref) * 100) + "%</span></div>";
-    return '<div class="price"><b>' + fmt(p.precio) + "</b>" + (p.antes ? "<s>" + fmt(p.antes) + '</s><span class="off">−' + Math.round((1 - p.precio / p.antes) * 100) + "%</span>" : "") + '</div><p class="hint10">Llevando ' + DESDE + "+: <b>" + fmt(disc(p)) + "</b></p>";
+    return '<div class="price"><b>' + fmt(p.precio) + "</b>" + (p.antes ? "<s>" + fmt(p.antes) + '</s><span class="off">−' + Math.round((1 - p.precio / p.antes) * 100) + "%</span>" : "") + "</div>" + (SIN_DESC ? "" : '<p class="hint10">Llevando ' + DESDE + "+: <b>" + fmt(disc(p)) + "</b></p>");
   }
   function actHTML(p) {
     if (p.opciones) return '<button class="add" type="button" data-add="' + p.id + '">Agregar</button>';
@@ -728,6 +730,7 @@ h1, h2, h3 { text-wrap: balance; }
     }
   }
   function syncSlots() {
+    if (SIN_DESC) return;
     var t = totals();
     var slots = "";
     for (var i = 0; i < DESDE; i++) slots += "<i" + (i < t.nd ? ' class="on"' : "") + "></i>";
@@ -766,7 +769,7 @@ h1, h2, h3 { text-wrap: balance; }
     var rows = '<div class="sum-row"><span>' + t.n + (t.n === 1 ? " producto" : " productos") + " a precio de lista</span><span>" + fmt(t.sub) + "</span></div>";
     if (t.on) rows += '<div class="sum-row save"><span>Descuento ' + PCT_TXT + " por llevar " + DESDE + " o más" + (t.combos ? " (sin combos)" : "") + "</span><span>−" + fmt(t.save) + "</span></div>";
     rows += '<div class="sum-row total"><span>Total</span><strong>' + fmt(t.total) + "</strong></div>";
-    if (!t.on) rows += '<p class="sum-note">Sumá <b>' + t.falta + (t.falta === 1 ? " producto más" : " productos más") + "</b> y se descuenta el " + PCT_TXT + " de " + (t.combos ? "los productos sueltos (los combos ya tienen precio cerrado)" : "todo el pedido") + (t.potencial ? ": con lo que ya tenés, ahorrás <b>" + fmt(t.potencial) + "</b> o más" : "") + ".</p>";
+    if (!t.on && !SIN_DESC) rows += '<p class="sum-note">Sumá <b>' + t.falta + (t.falta === 1 ? " producto más" : " productos más") + "</b> y se descuenta el " + PCT_TXT + " de " + (t.combos ? "los productos sueltos (los combos ya tienen precio cerrado)" : "todo el pedido") + (t.potencial ? ": con lo que ya tenés, ahorrás <b>" + fmt(t.potencial) + "</b> o más" : "") + ".</p>";
     $("sums").innerHTML = rows;
     updateLink();
   }
@@ -833,6 +836,7 @@ h1, h2, h3 { text-wrap: balance; }
     var p = BY[prodId]; if (!p) return;
     $("p-price").innerHTML = priceHTML(p);
     var q = qtyOf(p.id), t = totals();
+    if (SIN_DESC) { $("p-have").textContent = q ? "Tenés " + q + " en tu pedido" : ""; return; }
     if (p.sinDescuento) { $("p-have").textContent = (qtyOf(p.id) ? "Tenés " + qtyOf(p.id) + " en tu pedido · " : "") + "Precio cerrado: no suma para el " + PCT_TXT + " OFF."; return; }
     var falta = "te " + (t.falta === 1 ? "falta 1" : "faltan " + t.falta) + " para el " + PCT_TXT + " OFF";
     $("p-have").textContent = q ? "Tenés " + q + " en tu pedido · " + (t.on ? PCT_TXT + " OFF aplicado" : falta)
@@ -957,9 +961,14 @@ h1, h2, h3 { text-wrap: balance; }
   document.addEventListener("keydown", function (e) { if (e.key !== "Escape") return; if (!$("prod").hidden) closeProd(); else if (!$("cart").hidden) closeCart(); });
 
   // Inicio
+  if (SIN_DESC) {
+    document.querySelectorAll(".promo, .promo-mini").forEach(function (el) { el.style.display = "none"; });
+    var paso = document.querySelector(".steps li p"); if (paso) paso.textContent = "Tocá «Agregar» en todo lo que quieras llevar.";
+  } else {
   $("seal-pct").textContent = PCT_TXT;
   $("promo-h").textContent = "Llevando " + DESDE + " productos, " + PCT_TXT + " de descuento";
   $("promo-p").textContent = "Se cuentan todas las unidades del pedido: combiná perfumes, decants, fundas o lo que quieras. El descuento se aplica solo al llegar a " + DESDE + ". Los combos ya tienen su precio cerrado.";
+  }
   var m = /^549(\d{3})(\d{3})(\d{4})$/.exec(WA);
   $("wa-num").textContent = m ? "+54 9 " + m[1] + " " + m[2] + "-" + m[3] : "+" + WA;
   $("wa-help").href = waLink("¡Hola! Quería hacerte una consulta.");
