@@ -9,6 +9,11 @@ Shorts no cuentan). Además, a partir de 8 minutos se pueden poner anuncios a mi
 suscriptores y llevan gente a los vídeos largos.
 
 ## 0. Preparar
+**Antes de nada: si en `publicaciones.json` hay 2 o más vídeos largos (`formato: video`) en `borrador` sin el «sí» del
+usuario, no hagas vídeo nuevo.** Pon los borradores en las horas libres de hoy (`vidiq_social_post_draft_update`),
+sube los Shorts aprobados que toquen y recuérdale que los tiene pendientes. Fabricar más solo acumula trabajo que no se
+puede subir (vidIQ gratis: 3 subidas al día).
+
 ```bash
 cd canal-curiosidades
 FECHA=$(TZ=Europe/Madrid date +%F)
@@ -72,7 +77,7 @@ artículos científicos, enciclopedias o grandes medios. Si las fuentes no coinc
 Si algo es leyenda, dilo («no hay ninguna ley que…»). **No inventes cifras.** Guarda entre 3 y 6 enlaces en `fuentes`.
 
 ## 3. Escribir el guion: `guiones/$FECHA-<slug>.json`
-**Formato del vídeo: una lista de 5 a 7 elementos del mismo tema** («7 lugares donde…», «6 animales que…»), como
+**Formato del vídeo: una lista de 8 a 12 elementos del mismo tema** («7 lugares donde…», «6 animales que…»), como
 `guiones/2026-11-27-11-lugares.json`. Es lo que mejor funciona en curiosidades y deja un capítulo por elemento:
 - **Intro (2 escenas):** el gancho, en menos de 15 s, con lo mejor de la lista («…y el número uno ni siquiera te dejan
   pisarlo»), y una promesa.
@@ -95,7 +100,7 @@ Los campos:
 | `etiquetas` (8–12), `hashtags` (3) | En español y en minúsculas |
 | `pron` | Pronunciación para la voz: `{"Longyearbyen": "Long yir bien"}` (los subtítulos usan el texto original) |
 | `fuentes` | `[{"titulo": …, "url": …}]` |
-| `escenas` | **26–34 escenas, 1.450–1.800 palabras en total** (8–10 min), con **15–25 fotos distintas** |
+| `escenas` | **30–40 escenas, 1.480–1.800 palabras en total** (8–10 min; la voz va a unos **0,33 s por palabra**), con **25–35 fotos distintas** |
 | `short` | `titulo` (con #shorts), `gancho` (2 líneas), `descripcion`, `escenas`: **4–6, 90–140 palabras** (menos de 55 s) |
 
 Cada escena tiene `titulo` (en pantalla, MAYÚSCULAS, ≤ 28 caracteres), `capitulo` (texto del capítulo en YouTube),
