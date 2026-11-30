@@ -9,6 +9,14 @@
    "estado": "subido a mano"
   },
   {
+   "id": "2026-11-27-longyearbyen",
+   "formato": "short",
+   "titulo": "Short de Longyearbyen",
+   "publicar": "2026-11-27",
+   "estado": "subido a mano",
+   "nota": "Subido a mano por el usuario (222 visitas el 30/11)."
+  },
+  {
    "id": "2026-11-27-s10-okunoshima",
    "formato": "short",
    "titulo": "La isla de los conejos que ESCONDE un secreto oscuro 🐰 #shorts",
@@ -158,8 +166,9 @@
    "publicar": "2026-12-05T21:00:00+01:00",
    "vidiq_post": "bc72651f-6651-4cf6-b52e-3da10a1a90ca",
    "revision": "59a16a6e",
-   "estado": "aprobado",
-   "subir_el": "2026-12-05"
+   "estado": "subido a mano",
+   "subir_el": "2026-12-05",
+   "nota": "El usuario lo subió a mano (333 visitas el 30/11). No publicar el borrador de vidIQ: saldría duplicado."
   }
  ],
  "notas": "Plan gratuito de vidIQ: 3 subidas a YouTube al día (se reinicia a medianoche del Pacífico, las 9:00 en España). Cada día: vídeo + Short del día y 1 Short pendiente. Estados: borrador (falta el «sí»), aprobado (con «sí», se sube el día subir_el), programado (ya en YouTube, sale a su hora), subido a mano."

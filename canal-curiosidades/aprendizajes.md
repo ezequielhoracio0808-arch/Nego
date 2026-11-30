@@ -12,7 +12,11 @@ Datos de cada vídeo en `rendimiento.json`. Para verlos: `python3 tools/rendimie
   otra duración...). Así se aprende sin perder visitas.
 
 ## Receta actual de los Shorts
-*Estado: hipótesis sacadas de la investigación de vidIQ del 27/11. Aún no hay datos del canal.*
+*Estado: hipótesis de vidIQ (27/11) + primeros datos del canal (30/11, capturas de YouTube Studio).*
+0. **NUEVO (30/11, regla provisional): «PROHIBIDO» o «PROHIBIDA» en el título siempre que sea verdad.** Los Shorts que lo
+   llevan van a 36–46 visitas por hora (Monte Athos con 1.400 visitas; serpientes con 1.200); los que no, a 9–15
+   (Okunoshima con 459; Baarle con 229). Pueden valer otras palabras del mismo tipo («NADIE puede», «NUNCA»).
+   Hay pocos datos: se confirma o se quita en los próximos análisis.
 1. **Gancho:** el dato más sorprendente en la primera frase, en menos de 3 segundos y sin presentarse.
    Por ejemplo: «En este pueblo de España se prohibió morir».
 2. **Duración:** de 28 a 35 segundos. Los Shorts de misterios que más superan a su canal duran unos 28 s.
@@ -29,8 +33,17 @@ Datos de cada vídeo en `rendimiento.json`. Para verlos: `python3 tools/rendimie
 4. **Domingo:** recopilación de 25–30 min con los 3 vídeos de la semana con más visitas por hora.
 5. **Miniatura:** 2 líneas que complementen el título (no lo repitan) y una foto con un sujeto claro.
 
+## Público (30/11)
+- **Latinoamericano:** Argentina 30 %, Estados Unidos 18 % (seguramente hispanohablantes), México 2 %. Hombres el 64 %;
+  de 25 a 54 años el 64 %. **No uses referencias que solo entienda alguien de España** («un enchufe de casa en España»,
+  «como de Madrid a Barcelona»). Usa comparaciones universales y, cuando se pueda, ejemplos de Latinoamérica.
+- **Vídeos largos:** el de los 11 lugares solo tuvo 2 visitas en 42 h y salió con un fotograma automático como
+  miniatura, porque YouTube rechazó la propia (seguramente el canal no está verificado). De momento las visitas vienen
+  de los Shorts: cada Short debe enlazar a su vídeo largo como «vídeo relacionado» (eso lo hace el usuario en YouTube Studio).
+
 ## Pruebas pendientes (una cada 3 Shorts)
-- [ ] Animales con «¿Sabías que…?» (lo que más crece ahora en curiosidades).
+- [en curso] Animales con «¿Sabías que…?»: Short de la medusa inmortal (borrador del 30/11).
+- [ ] Voz latinoamericana (es_MX «ald» o es_AR «daniela») frente a la voz de España.
 - [ ] Gancho en forma de pregunta frente a afirmación.
 - [ ] Shorts más cortos (unos 25 s) frente a 35 s.
 - [ ] Serie numerada: «Lugares prohibidos del mundo #1, #2…».
@@ -40,3 +53,4 @@ Datos de cada vídeo en `rendimiento.json`. Para verlos: `python3 tools/rendimie
 | Fecha | Vídeos con datos | Qué se vio | Qué se cambió |
 |---|---|---|---|
 | 27/11/2026 | 0 | Primeros vídeos programados para el 28/11 | Receta inicial (hipótesis) |
+| 30/11/2026 | 5 (capturas del usuario) | Con «PROHIBIDO» en el título: 36–46 visitas/h; sin él: 9–15. Vídeo largo: 2 visitas. Público: Argentina 30 %, EE. UU. 18 % | Regla provisional: «PROHIBIDO» en el título cuando sea verdad. Nada de referencias solo de España |

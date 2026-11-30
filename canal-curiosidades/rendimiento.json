@@ -1,0 +1,124 @@
+{
+ "videos": {
+  "jng4auGu0v8": {
+   "youtube": "jng4auGu0v8",
+   "id": "2026-11-27-s10-okunoshima",
+   "formato": "short",
+   "titulo": "La isla de los conejos que ESCONDE un secreto oscuro 🐰 #shorts",
+   "publicado": "2026-11-28T10:00:00+01:00",
+   "rasgos": {
+    "categoria": "lugares",
+    "gancho": "afirmación",
+    "gancho_texto": "Esta isla de Japón está llena de conejos. Pero esconde un secreto muy oscuro.",
+    "titulo_emoji": true,
+    "titulo_prohibido": false,
+    "hora": "10",
+    "duracion_s": 33.7,
+    "tramo_duracion": "30-35 s"
+   },
+   "mediciones": [
+    {
+     "fecha": "2026-11-30T10:44+00:00",
+     "horas": 50,
+     "views": 459
+    }
+   ]
+  },
+  "zwob2Xp4Xj4": {
+   "youtube": "zwob2Xp4Xj4",
+   "id": "2026-11-27-s03-monte-athos",
+   "formato": "short",
+   "titulo": "El lugar de Europa donde las MUJERES tienen PROHIBIDA la entrada #shorts",
+   "publicado": "2026-11-28T21:00:00+01:00",
+   "rasgos": {
+    "categoria": "lugares",
+    "gancho": "afirmación",
+    "gancho_texto": "Hay un lugar en Europa donde las mujeres tienen prohibida la entrada desde hace casi mil a",
+    "titulo_emoji": false,
+    "titulo_prohibido": true,
+    "hora": "21",
+    "duracion_s": 31.1,
+    "tramo_duracion": "30-35 s"
+   },
+   "mediciones": [
+    {
+     "fecha": "2026-11-30T10:44+00:00",
+     "horas": 39,
+     "views": 1400
+    }
+   ]
+  },
+  "5k4VDf1b3go": {
+   "youtube": "5k4VDf1b3go",
+   "id": "2026-11-27-s05-isla-serpientes",
+   "formato": "short",
+   "titulo": "La isla de Brasil donde está PROHIBIDO desembarcar 🐍 #shorts",
+   "publicado": "2026-11-29T10:00:00+01:00",
+   "rasgos": {
+    "categoria": "lugares",
+    "gancho": "afirmación",
+    "gancho_texto": "Frente a la costa de Brasil hay una isla donde está prohibido desembarcar.",
+    "titulo_emoji": true,
+    "titulo_prohibido": true,
+    "hora": "10",
+    "duracion_s": 32.0,
+    "tramo_duracion": "30-35 s"
+   },
+   "mediciones": [
+    {
+     "fecha": "2026-11-30T10:44+00:00",
+     "horas": 26,
+     "views": 1200
+    }
+   ]
+  },
+  "jxBxe8NRfd8": {
+   "youtube": "jxBxe8NRfd8",
+   "id": "2026-11-27-s08-baarle",
+   "formato": "short",
+   "titulo": "El pueblo donde la FRONTERA pasa por dentro de las casas 🇧🇪🇳🇱 #shorts",
+   "publicado": "2026-11-29T21:00:00+01:00",
+   "rasgos": {
+    "categoria": "lugares",
+    "gancho": "afirmación",
+    "gancho_texto": "En este pueblo, la frontera entre dos países pasa por dentro de algunas casas.",
+    "titulo_emoji": false,
+    "titulo_prohibido": false,
+    "hora": "21",
+    "duracion_s": 35.7,
+    "tramo_duracion": ">=35 s"
+   },
+   "mediciones": [
+    {
+     "fecha": "2026-11-30T10:44+00:00",
+     "horas": 15,
+     "views": 229
+    }
+   ]
+  },
+  "PbGAsE0VjNU": {
+   "youtube": "PbGAsE0VjNU",
+   "id": "2026-11-27-11-lugares",
+   "formato": "video",
+   "titulo": "11 LUGARES PROHIBIDOS y EXTRAÑOS del mundo que parecen mentira",
+   "publicado": "2026-11-28T18:00:00+01:00",
+   "rasgos": {
+    "categoria": "lugares",
+    "gancho": "afirmación",
+    "gancho_texto": "Un pueblo donde el alcalde prohibió morirse. Una isla que cambia de país cada seis meses. ",
+    "titulo_emoji": false,
+    "titulo_prohibido": true,
+    "hora": "18",
+    "duracion_s": 400.5,
+    "tramo_duracion": ">=5 min"
+   },
+   "mediciones": [
+    {
+     "fecha": "2026-11-30T10:44+00:00",
+     "horas": 42,
+     "views": 2
+    }
+   ]
+  }
+ }
+}
