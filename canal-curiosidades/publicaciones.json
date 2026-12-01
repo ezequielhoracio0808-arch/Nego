@@ -69,26 +69,6 @@
    "url": "https://www.youtube.com/watch?v=jxBxe8NRfd8"
   },
   {
-   "id": "2026-11-28-lugares-prohibidos",
-   "formato": "short",
-   "titulo": "La isla que NACIÓ en 1963 y que NADIE puede pisar 🌋 #shorts",
-   "publicar": "2026-11-30T13:00:00+01:00",
-   "vidiq_post": "17e4159b-ab0d-4f72-ad75-d04599d1ca6d",
-   "revision": "a1e0c83f",
-   "estado": "borrador",
-   "subir_el": "2026-11-30"
-  },
-  {
-   "id": "2026-11-28-lugares-prohibidos",
-   "formato": "video",
-   "titulo": "10 LUGARES PROHIBIDOS que NUNCA podrás visitar",
-   "publicar": "2026-11-30T18:00:00+01:00",
-   "vidiq_post": "afe49b06-7765-4548-9a84-c3423c197e1a",
-   "revision": "a8ea9785",
-   "estado": "borrador",
-   "subir_el": "2026-11-30"
-  },
-  {
    "id": "2026-11-27-s01-lanjaron",
    "formato": "short",
    "titulo": "En este pueblo de España se PROHIBIÓ MORIR 😳 #shorts",
@@ -100,22 +80,22 @@
    "url": "https://www.youtube.com/watch?v=j6sG7tIasSU"
   },
   {
-   "id": "2026-11-30-animales-otro-planeta",
+   "id": "2026-11-28-lugares-prohibidos",
    "formato": "short",
-   "titulo": "¿Sabías que esta medusa NO MUERE de vieja? 🌊 #shorts",
+   "titulo": "La isla que NACIÓ en 1963 y donde está PROHIBIDO poner un pie 🌋 #shorts",
    "publicar": "2026-12-01T13:00:00+01:00",
-   "vidiq_post": "58dc9c89-669d-49e6-a531-d48d2756518e",
-   "revision": "c45a056a",
+   "vidiq_post": "17e4159b-ab0d-4f72-ad75-d04599d1ca6d",
+   "revision": "06434812",
    "estado": "borrador",
    "subir_el": "2026-12-01"
   },
   {
-   "id": "2026-11-30-animales-otro-planeta",
+   "id": "2026-11-28-lugares-prohibidos",
    "formato": "video",
-   "titulo": "12 ANIMALES que parecen de OTRO PLANETA (y son reales)",
+   "titulo": "10 LUGARES PROHIBIDOS que NUNCA podrás visitar",
    "publicar": "2026-12-01T18:00:00+01:00",
-   "vidiq_post": "a1bf31a8-f617-4cf0-b709-4deacc9c51f6",
-   "revision": "0519a255",
+   "vidiq_post": "afe49b06-7765-4548-9a84-c3423c197e1a",
+   "revision": "50d6afd9",
    "estado": "borrador",
    "subir_el": "2026-12-01"
   },
@@ -127,7 +107,28 @@
    "vidiq_post": "f687f97c-e52c-437d-bd64-a729817904d6",
    "revision": "28dc4535",
    "estado": "aprobado",
-   "subir_el": "2026-12-01"
+   "subir_el": "2026-12-01",
+   "nota": "1/12: vidIQ pide verificar de nuevo la conexión con YouTube; publicar en cuanto el usuario la verifique."
+  },
+  {
+   "id": "2026-11-30-animales-otro-planeta",
+   "formato": "short",
+   "titulo": "¿Sabías que esta medusa NO MUERE de vieja? 🌊 #shorts",
+   "publicar": "2026-12-02T13:00:00+01:00",
+   "vidiq_post": "58dc9c89-669d-49e6-a531-d48d2756518e",
+   "revision": "d86c82fe",
+   "estado": "borrador",
+   "subir_el": "2026-12-02"
+  },
+  {
+   "id": "2026-11-30-animales-otro-planeta",
+   "formato": "video",
+   "titulo": "12 ANIMALES que parecen de OTRO PLANETA (y son reales)",
+   "publicar": "2026-12-02T18:00:00+01:00",
+   "vidiq_post": "a1bf31a8-f617-4cf0-b709-4deacc9c51f6",
+   "revision": "1fb264c8",
+   "estado": "borrador",
+   "subir_el": "2026-12-02"
   },
   {
    "id": "2026-11-27-s04-isla-faisanes",
