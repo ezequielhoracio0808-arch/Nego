@@ -54,8 +54,8 @@ Datos de cada vídeo en `rendimiento.json`. Para verlos: `python3 tools/rendimie
 
 ## Pruebas pendientes (una cada 3 Shorts)
 - [en curso] Animales con «¿Sabías que…?»: Short de la medusa inmortal (borrador del 30/11).
-- [en curso] Voz mexicana (es_MX «ald»), pedida por el usuario el 1/12: todo lo producido desde el 4/12 la usa. Comparar
-  visitas por hora y % visto con los Shorts de la voz de España (hasta el 30/11).
+- [cerrada, 4/12] Voz mexicana (es_MX «ald»): el usuario la escuchó y prefiere la de los primeros vídeos
+  (es_ES «davefx», con el audio de siempre). No volver a cambiar la voz sin preguntarle.
 - [ ] Gancho en forma de pregunta frente a afirmación.
 - [ ] Shorts más cortos (unos 25 s) frente a 35 s.
 - [ ] Serie numerada: «Lugares prohibidos del mundo #1, #2…».
@@ -66,4 +66,4 @@ Datos de cada vídeo en `rendimiento.json`. Para verlos: `python3 tools/rendimie
 |---|---|---|---|
 | 27/11/2026 | 0 | Primeros vídeos programados para el 28/11 | Receta inicial (hipótesis) |
 | 30/11/2026 | 5 (capturas del usuario) | Con «PROHIBIDO» en el título: 36–46 visitas/h; sin él: 9–15. Vídeo largo: 2 visitas. Público: Argentina 30 %, EE. UU. 18 % | Regla provisional: «PROHIBIDO» en el título cuando sea verdad. Nada de referencias solo de España |
-| 04/12/2026 | 7 Shorts y 1 vídeo (analítica de vidIQ) | PROHIBIDO: 1.503 y 1.231 frente a una mediana de 332. Lanjarón («de España»): 1 visita. Black Friday (actualidad, pregunta): 1.208. Los Shorts se paran a las 48 h. Vídeo largo: 2 visitas, 7 % visto | PROHIBIDO pasa a regla; nada de «España» en el título; se comparan visitas totales; voz mexicana desde hoy |
+| 04/12/2026 | 7 Shorts y 1 vídeo (analítica de vidIQ) | PROHIBIDO: 1.503 y 1.231 frente a una mediana de 332. Lanjarón («de España»): 1 visita. Black Friday (actualidad, pregunta): 1.208. Los Shorts se paran a las 48 h. Vídeo largo: 2 visitas, 7 % visto | PROHIBIDO pasa a regla; nada de «España» en el título; se comparan visitas totales; probada la voz mexicana y descartada (el usuario prefiere la original) |

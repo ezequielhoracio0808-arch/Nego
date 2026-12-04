@@ -20,7 +20,7 @@ FECHA=$(TZ=America/Argentina/Buenos_Aires date +%F)
 ls guiones/$FECHA-* 2>/dev/null && echo "YA HAY VÍDEO HOY"   # si ya existe, para aquí: no hagas otro
 python3 -c "import piper" 2>/dev/null || pip install piper-tts
 ```
-La voz mexicana (`es_MX-ald-medium`, desde el 4/12) se descarga sola en `~/.cache/piper-voces/` si no está.
+La voz (`es_ES-davefx-medium`, la de los primeros vídeos; el usuario la prefiere a la mexicana) se descarga sola en `~/.cache/piper-voces/` si no está.
 
 ## 1. Investigar qué funciona
 ```bash
@@ -100,7 +100,7 @@ Los campos:
 | `etiquetas` (8–12), `hashtags` (3) | En español y en minúsculas |
 | `pron` | Pronunciación para la voz: `{"Longyearbyen": "Long yir bien"}` (los subtítulos usan el texto original) |
 | `fuentes` | `[{"titulo": …, "url": …}]` |
-| `escenas` | **30–40 escenas, 1.300–1.650 palabras en total** (8–10 min; la voz mexicana va a unos **0,37 s por palabra** con las pausas), con **25–35 fotos distintas** |
+| `escenas` | **30–40 escenas, 1.480–1.800 palabras en total** (8–10 min; la voz va a unos **0,33 s por palabra**; por debajo de 1.480 palabras no llega a 8 min), con **25–35 fotos distintas** |
 | `short` | `titulo` (con #shorts), `gancho` (2 líneas), `descripcion`, `escenas`: **4–6, 90–140 palabras** (menos de 55 s) |
 
 Cada escena tiene `titulo` (en pantalla, MAYÚSCULAS, ≤ 28 caracteres), `capitulo` (texto del capítulo en YouTube),
@@ -111,7 +111,7 @@ Cada escena tiene `titulo` (en pantalla, MAYÚSCULAS, ≤ 28 caracteres), `capit
 
 **Estilo:** español neutro de Latinoamérica (el público es sobre todo argentino, de EE. UU. y de México): «ustedes» y
 nunca «vosotros», nada de palabras solo de España («chaval», «móvil», «coger», «vale»), frases cortas, tono de conversación,
-sin relleno. La voz es mexicana: escribe como se habla allí y no como en España.
+sin relleno. La voz es de España, pero el texto es neutro: que lo entienda igual alguien de Buenos Aires que de México.
 - **Escena 1 = gancho** (menos de 15 s): el dato más sorprendente y una promesa («quédate hasta el final porque…»). Cumple la promesa.
 - Mete una pregunta o un giro cada 3–4 escenas para que la gente no se vaya.
 - **Última escena:** pregunta para los comentarios y «suscríbete a Dato Oculto: cada día, una curiosidad nueva».

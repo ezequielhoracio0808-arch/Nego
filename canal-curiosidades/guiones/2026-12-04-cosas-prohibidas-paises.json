@@ -2,7 +2,7 @@
  "tema": "10 cosas normales que están prohibidas en otros países: dar de comer a las palomas en Venecia, sentarse en la escalinata de Roma, chanclas en Cinque Terre, tacones en la Acrópolis, el inhalador Vicks en Japón, los nombres libres en Dinamarca, los andadores en Canadá, el chicle en Singapur, las bolsas de plástico en Kenia y tener un solo cobayo en Suiza",
  "por_que": "Análisis del 4/12: «PROHIBIDO/A» en el título es la regla que más visitas da (Monte Athos 1.503, serpientes 1.231, frente a una mediana de 332). El público es latinoamericano: todo son leyes de fuera, ninguna de Latinoamérica ni de España, y se cuentan como «en tu país es normal». Las búsquedas de «cosas prohibidas en otros países» y «leyes raras del mundo» son un clásico de las listas de curiosidades. Categoría nueva frente a los dos últimos vídeos (lugares y animales). Primer vídeo con la voz mexicana.",
  "categoria": "lugares",
- "prueba": "voz mexicana (es_MX ald) frente a la voz de España",
+ "prueba": "la palabra PROHIBIDO en un vídeo largo de países (regla 0), con la voz original",
  "titulo": "10 cosas NORMALES que están PROHIBIDAS en otros países",
  "miniatura": [
   "¿MULTA",
@@ -55,6 +55,10 @@
   {
    "titulo": "CNN Travel — Fines for sitting on the Spanish Steps",
    "url": "https://amp.cnn.com/cnn/travel/article/spanish-steps-rome-sitting-fine"
+  },
+  {
+   "titulo": "The Philadelphia Inquirer — Rome bans sitting on the Spanish Steps",
+   "url": "https://inquirer.com/news/rome-spanish-steps-italy-20190808.html"
   },
   {
    "titulo": "Lonely Planet — Cinque Terre footwear fines",
@@ -117,6 +121,10 @@
    "url": "https://guinnessworldrecords.com/world-records/637324-most-severe-plastic-bag-penalties"
   },
   {
+   "titulo": "Kenyans.co.ke — NEMA begins crackdown amid re-emergence of plastic bags",
+   "url": "https://www.kenyans.co.ke/news/116468-kenyans-risk-ksh4-million-fine-nema-begins-crackdown-amid-re-emergence-plastic-bags"
+  },
+  {
    "titulo": "The World (PRI) — Rent a guinea pig in Switzerland",
    "url": "https://www.pri.org/stories/2011-09-21/rent-guinea-pig-switzerland"
   },
@@ -148,7 +156,7 @@
    "imagen": "File:Pigeons on Piazza San Marco IMG 0773.JPG"
   },
   {
-   "narracion": "Los vendedores de maíz tuvieron que cerrar, y quien da de comer a las palomas se arriesga a una multa. Algunos amantes de los animales protestaron llevando kilos de alpiste a la plaza. Pero la norma sigue: en Venecia, a las palomas mejor ni las mires.",
+   "narracion": "Los diecinueve vendedores de maíz con licencia tuvieron que cerrar, y quien da de comer a las palomas se arriesga a una multa. Algunos amantes de los animales protestaron llevando kilos de alpiste a la plaza. Pero la norma sigue: en Venecia, a las palomas mejor ni las mires.",
    "imagen": "File:Pigeons on Piazza San Marco IMG 0779.JPG"
   },
   {
@@ -163,7 +171,7 @@
    "imagen": "File:Spanish Steps, Rome (Ank Kumar) 03.jpg"
   },
   {
-   "narracion": "La multa por sentarte es de doscientos cincuenta euros, y puede subir a unos cuatrocientos si además ensucias o dañas los escalones. Y la misma norma se aplica en otros monumentos de la ciudad, como la Fontana di Trevi. Así que en Roma, mejor descansa de pie.",
+   "narracion": "La multa por sentarte es de doscientos cincuenta euros, y puede subir a unos cuatrocientos si además ensucias o dañas los escalones. Hubo críticas: algunos dijeron que multar a la gente por sentarse, sobre todo a los mayores, era exagerado. Pero la norma se aplica también en otros monumentos, como la Fontana di Trevi. Así que en Roma, mejor descansa de pie.",
    "imagen": "File:Fontaine Trevi - Rome.jpg"
   },
   {
@@ -178,7 +186,7 @@
    "imagen": "File:Sentiero Azzurro near Vernazza.jpg"
   },
   {
-   "narracion": "Los guardas del parque pueden revisar tu calzado, no dejarte pasar y multarte ahí mismo. La multa va de cincuenta a dos mil quinientos euros. Así que, si vas, lleva zapatos de montaña: las chanclas, solo para la playa.",
+   "narracion": "Los guardas del parque pueden revisar tu calzado, no dejarte pasar y multarte ahí mismo. La multa va de cincuenta a dos mil quinientos euros. Así que, si vas, lleva zapatos de montaña: las chanclas, solo para la playa. Y en los días de más turistas, algunos senderos ya son de un solo sentido, como una calle.",
    "imagen": "File:Flip-Flops 2011.JPG"
   },
   {
@@ -208,7 +216,7 @@
    "imagen": "Narita International Airport terminal"
   },
   {
-   "narracion": "Y ojo, porque no valen excusas: aunque tengas una receta de tu médico, las autoridades advierten que te pueden detener si los llevas. Lo mejor es dejarlos en casa y, si te resfrías allá, comprar los que venden en las farmacias japonesas.",
+   "narracion": "Y ojo, porque no valen excusas: aunque tengas una receta de tu médico, las autoridades advierten que te pueden detener si los llevas. Lo mejor es dejarlos en casa y, si te resfrías allá, comprar los que venden en las farmacias japonesas. Y si necesitas llevar ciertos medicamentos con receta, Japón tiene un trámite para pedir permiso antes del viaje.",
    "imagen": "File:Qol Pharmacy Tennoji.jpg"
   },
   {
@@ -228,7 +236,7 @@
   },
   {
    "titulo": "CANADÁ",
-   "narracion": "Seguro que tú o alguien de tu familia aprendió a caminar en uno de estos: un andador, la andadera con ruedas con la que el bebé va de un lado a otro. Pues en Canadá está prohibido venderlos desde 2004.",
+   "narracion": "Seguro que tú o alguien de tu familia aprendió a caminar en uno de estos: un andador, la andadera con ruedas con la que el bebé va de un lado a otro. Pues en Canadá está prohibido venderlos desde 2004. Y eso que las tiendas canadienses ya habían dejado de venderlos por su cuenta en 1989. El problema es que seguían llegando de fuera.",
    "imagen": "File:Amerikaanse baby in loopstoel op Schiphol, Bestanddeelnr 913-3265.jpg",
    "cifra": "#4",
    "capitulo": "4. Canadá: el andador para bebés"
@@ -244,7 +252,7 @@
   },
   {
    "titulo": "SINGAPUR",
-   "narracion": "Ahora vamos a Singapur, una de las ciudades más limpias del mundo. Y parte del secreto está en una ley de 1992 que todavía sigue en pie: en Singapur está prohibido vender chicle.",
+   "narracion": "Ahora vamos a Singapur, una de las ciudades más limpias del mundo. Y parte del secreto está en una ley de 1992 que todavía sigue en pie: en Singapur está prohibido vender chicle. A quien lo vendiera le podía caer una multa de hasta dos mil dólares de Singapur.",
    "imagen": "File:Puente Helix, museo ArtScience y hotel Marina Bay Sands, Marina Bay, Singapur, 2023-08-17, DD 67-69 HDR.jpg",
    "cifra": "#3",
    "capitulo": "3. Singapur: vender chicle"
@@ -254,7 +262,7 @@
    "imagen": "File:SBS Transit Downtown Line train door 10-11-2023(2).jpg"
   },
   {
-   "narracion": "Ojo: masticar chicle nunca ha sido ilegal. Lo prohibido es venderlo e importarlo. Desde 2004 solo se vende chicle con fines médicos, como el de nicotina, en farmacias y consultorios dentales, y hay que anotar el nombre de quien lo compra.",
+   "narracion": "Ojo: masticar chicle nunca ha sido ilegal. Lo prohibido es venderlo e importarlo. Desde 2004, gracias a un tratado de libre comercio con Estados Unidos, solo se vende chicle con fines médicos, como el de nicotina, en farmacias y consultorios dentales, y hay que anotar el nombre de quien lo compra.",
    "imagen": "File:Xylitol chewing gum in a blue bowl.jpg"
   },
   {
@@ -270,7 +278,7 @@
    "cifra": "4 AÑOS"
   },
   {
-   "narracion": "¿Por qué tan duro? Las bolsas tapaban los desagües, provocaban inundaciones y se las comían las vacas y las cabras. Hoy muchos kenianos van a comprar con bolsas de tela, aunque las de plástico no han desaparecido del todo.",
+   "narracion": "¿Por qué tan duro? Las bolsas tapaban los desagües, provocaban inundaciones y se las comían las vacas y las cabras. Hoy muchos kenianos van a comprar con bolsas de tela, aunque las de plástico no han desaparecido del todo. En 2023, las autoridades lanzaron una nueva campaña para perseguirlas.",
    "imagen": "File:Plastic bag litter in Crocodile river, Pelindaba.jpg"
   },
   {

@@ -17,7 +17,8 @@ import comun as C
 
 FPS = 30
 XF = 0.5          # fundido entre escenas (s)
-GAP_FRASE = 0.24  # silencio entre frases (cada frase ya va recortada)
+LIMPIAR = bool(C.CFG["voz"].get("limpiar"))  # false = el audio de siempre (el de los primeros vídeos)
+GAP_FRASE = 0.24 if LIMPIAR else 0.12  # silencio entre frases (con LIMPIAR cada frase va recortada)
 VOZ_VER = "v2"    # cambia si cambia cómo se genera o se limpia la voz (invalida la caché)
 GAP_ESCENA = 0.55  # silencio entre escenas
 FONDO = (9, 13, 26)
@@ -70,10 +71,13 @@ def locucion(escenas, tdir, pron):
         starts.append(t)
         for fr in C.frases(sc["narracion"]):
             h = hashlib.sha1((fr + json.dumps(pron, sort_keys=True) + VOZ_VER + json.dumps(C.CFG["voz"], sort_keys=True)).encode()).hexdigest()[:12]
-            bruto = os.path.join(tdir, f"b_{h}.wav")
             p = os.path.join(tdir, f"v_{h}.wav")
-            C.tts(fr, bruto, pron)
-            d = limpiar_frase(bruto, p)
+            if LIMPIAR:
+                bruto = os.path.join(tdir, f"b_{h}.wav")
+                C.tts(fr, bruto, pron)
+                d = limpiar_frase(bruto, p)
+            else:
+                d = C.tts(fr, p, pron)
             segs.append({"t": t, "d": d, "wav": p, "escena": i, "texto": fr})
             t += d + GAP_FRASE
         t += GAP_ESCENA - GAP_FRASE
@@ -155,6 +159,8 @@ def mezclar(voz, mus, total, out):
     voz_fx = ("highpass=f=75,equalizer=f=280:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1:g=2.5,"
               "deesser=i=0.4:m=0.5:f=0.5,acompressor=threshold=-22dB:ratio=2.5:attack=6:release=150:makeup=1.5,"
               "aresample=48000:resampler=soxr")
+    if not LIMPIAR:
+        voz_fx = "aresample=48000"
     filt = (f"[0:a]{voz_fx},apad[vo];[1:a]aresample=48000,volume=0.20[mu];[vo]asplit[v1][v2];"
             "[mu][v1]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=450[duck];"
             f"[v2][duck]amix=inputs=2:normalize=0,atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5:LRA=11[out]")

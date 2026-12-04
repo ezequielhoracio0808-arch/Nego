@@ -4,9 +4,10 @@
   "acento": "#ffc22e",
   "zona_horaria": "America/Argentina/Buenos_Aires",
   "voz": {
-    "modelo": "es_MX-ald-medium",
-    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_MX/ald/medium/",
-    "velocidad": 0.95
+    "modelo": "es_ES-davefx-medium",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/",
+    "velocidad": 0.95,
+    "limpiar": false
   },
   "investigacion": {
     "busquedas": [
