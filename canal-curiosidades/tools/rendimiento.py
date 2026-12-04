@@ -143,7 +143,8 @@ def informe():
         if len(maduros) < 4:
             print(f"(Comparación por rasgos: hace falta un mínimo de 4 {formato}s con 48 h o más; hay {len(maduros)}.)")
             continue
-        print(f"\nComparación por rasgos ({len(maduros)} {formato}s con 48 h o más; mediana de visitas por hora y de % visto):")
+        print(f"\nComparación por rasgos ({len(maduros)} {formato}s con 48 h o más; mediana de visitas totales y de % visto).\n"
+              "  (Los Shorts consiguen casi todas sus visitas en los 2 primeros días: a partir de ahí se comparan las visitas totales.)")
         for clave in ("categoria", "gancho", "titulo_emoji", "titulo_prohibido", "hora", "tramo_duracion"):
             cubos = {}
             for v in maduros:
@@ -152,9 +153,9 @@ def informe():
                 continue
             print(f"  {clave}:")
             for k, vs in sorted(cubos.items()):
-                vph = statistics.median((x["mediciones"][-1].get("views") or 0) / max(x["mediciones"][-1].get("horas") or 1, 1) for x in vs)
+                vis = statistics.median(x["mediciones"][-1].get("views") or 0 for x in vs)
                 ret = statistics.median(x["mediciones"][-1].get("averageViewPercentage") or 0 for x in vs)
-                print(f"    {k:<12} n={len(vs):<3} visitas/h={vph:7.1f}  % visto={ret:5.0f}%")
+                print(f"    {k:<12} n={len(vs):<3} visitas={vis:7.0f}  % visto={ret:5.0f}%")
         print("  Ojo: con pocos vídeos las diferencias pueden ser casualidad. Busca patrones que se repitan.")
 
 

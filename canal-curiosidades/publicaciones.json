@@ -5,8 +5,10 @@
    "id": "2026-11-27-s11-black-friday",
    "formato": "short",
    "titulo": "¿Por qué se llama BLACK FRIDAY? No es lo que crees 🛍️ #shorts",
-   "publicar": "2026-11-27",
-   "estado": "subido a mano"
+   "publicar": "2026-11-27T12:00:00-03:00",
+   "estado": "subido a mano",
+   "url": "https://www.youtube.com/watch?v=2y9gnmsVl1k",
+   "nota": "URL deducida por las visitas (1.208 en analítica; 1,2 K en la captura del 30/11). Hora de subida aproximada."
   },
   {
    "id": "2026-11-27-longyearbyen",
@@ -167,12 +169,13 @@
    "id": "2026-11-27-s02-miyajima",
    "formato": "short",
    "titulo": "La isla de Japón donde NO podías NACER ni MORIR ⛩️ #shorts",
-   "publicar": "2026-12-05T21:00:00+01:00",
+   "publicar": "2026-11-29T12:00:00-03:00",
    "vidiq_post": "bc72651f-6651-4cf6-b52e-3da10a1a90ca",
    "revision": "59a16a6e",
    "estado": "subido a mano",
    "subir_el": "2026-12-05",
-   "nota": "El usuario lo subió a mano (333 visitas el 30/11). No publicar el borrador de vidIQ: saldría duplicado."
+   "nota": "El usuario lo subió a mano (333 visitas el 30/11). No publicar el borrador de vidIQ: saldría duplicado. URL deducida por las visitas (332 en analítica; 333 en la captura). Hora de subida aproximada (antes del 30/11).",
+   "url": "https://www.youtube.com/watch?v=Gm8pKbUEORQ"
   }
  ],
  "notas": "Horas de Argentina (UTC−3): Short del día 12:00, Short pendiente 17:00, vídeo 19:00. Plan gratuito de vidIQ: 3 subidas a YouTube al día (se reinicia a medianoche del Pacífico, las 5:00 en Argentina). Estados: borrador (falta el «sí»), aprobado (con «sí», se sube el día subir_el; si su hora ya pasó, se mueve con draft_update y se publica la revisión nueva), programado (ya en YouTube, sale a su hora), subido a mano."
