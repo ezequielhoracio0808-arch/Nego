@@ -100,7 +100,7 @@ Los campos:
 | `etiquetas` (8–12), `hashtags` (3) | En español y en minúsculas |
 | `pron` | Pronunciación para la voz: `{"Longyearbyen": "Long yir bien"}` (los subtítulos usan el texto original) |
 | `fuentes` | `[{"titulo": …, "url": …}]` |
-| `escenas` | **30–40 escenas, 1.480–1.800 palabras en total** (8–10 min; la voz va a unos **0,33 s por palabra**), con **25–35 fotos distintas** |
+| `escenas` | **30–40 escenas, 1.300–1.650 palabras en total** (8–10 min; la voz mexicana va a unos **0,37 s por palabra** con las pausas), con **25–35 fotos distintas** |
 | `short` | `titulo` (con #shorts), `gancho` (2 líneas), `descripcion`, `escenas`: **4–6, 90–140 palabras** (menos de 55 s) |
 
 Cada escena tiene `titulo` (en pantalla, MAYÚSCULAS, ≤ 28 caracteres), `capitulo` (texto del capítulo en YouTube),
