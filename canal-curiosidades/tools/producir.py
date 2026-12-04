@@ -17,7 +17,8 @@ import comun as C
 
 FPS = 30
 XF = 0.5          # fundido entre escenas (s)
-GAP_FRASE = 0.12  # silencio extra entre frases
+GAP_FRASE = 0.24  # silencio entre frases (cada frase ya va recortada)
+VOZ_VER = "v2"    # cambia si cambia cómo se genera o se limpia la voz (invalida la caché)
 GAP_ESCENA = 0.55  # silencio entre escenas
 FONDO = (9, 13, 26)
 CORTAS = set("a al de del el en la las lo los un una y o e u que con por para su sus mi se ni no te me le les nos muy más".split())
@@ -35,15 +36,44 @@ def escribir_wav(p, y, sr):
         w.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
+def limpiar_frase(src, dst):
+    """Deja cada frase lista para encadenar: sin continua, sin silencios irregulares al principio y al final,
+    con fundidos cortos (sin clics) y todas al mismo volumen (sin recortes)."""
+    a, sr = leer_wav(src)
+    y = a.astype(np.float32) / 32768
+    y -= y.mean()
+    win = int(0.01 * sr)
+    env = np.sqrt(np.convolve(y ** 2, np.ones(win) / win, "same"))
+    voz = np.where(env > max(env.max() * 0.03, 1e-4))[0]
+    if len(voz):
+        i0 = max(0, voz[0] - int(0.03 * sr))
+        i1 = min(len(y), voz[-1] + int(0.08 * sr))
+        y = y[i0:i1]
+    fi, fo = int(0.012 * sr), int(0.035 * sr)
+    if len(y) > fi + fo:
+        y[:fi] *= 0.5 - 0.5 * np.cos(np.linspace(0, np.pi, fi))
+        y[-fo:] *= 0.5 + 0.5 * np.cos(np.linspace(0, np.pi, fo))
+    act = np.abs(y) > 0.02
+    rms = np.sqrt((y[act] ** 2).mean()) if act.any() else 0
+    if rms > 0:
+        g = 10 ** (-17 / 20) / rms          # todas las frases al mismo nivel
+        g = min(g, 10 ** (-1.5 / 20) / max(np.abs(y).max(), 1e-6))  # sin pasar de −1,5 dBFS
+        y *= g
+    escribir_wav(dst, y, sr)
+    return len(y) / sr
+
+
 def locucion(escenas, tdir, pron):
     """Voz frase a frase. Devuelve segmentos, inicio de cada escena, duración total y wav de voz."""
     segs, starts, t = [], [], 0.35
     for i, sc in enumerate(escenas):
         starts.append(t)
         for fr in C.frases(sc["narracion"]):
-            h = hashlib.sha1((fr + json.dumps(pron, sort_keys=True)).encode()).hexdigest()[:12]
+            h = hashlib.sha1((fr + json.dumps(pron, sort_keys=True) + VOZ_VER + json.dumps(C.CFG["voz"], sort_keys=True)).encode()).hexdigest()[:12]
+            bruto = os.path.join(tdir, f"b_{h}.wav")
             p = os.path.join(tdir, f"v_{h}.wav")
-            d = C.tts(fr, p, pron)
+            C.tts(fr, bruto, pron)
+            d = limpiar_frase(bruto, p)
             segs.append({"t": t, "d": d, "wav": p, "escena": i, "texto": fr})
             t += d + GAP_FRASE
         t += GAP_ESCENA - GAP_FRASE
@@ -120,7 +150,12 @@ def musica(dur, path, seed):
 
 
 def mezclar(voz, mus, total, out):
-    filt = ("[0:a]aresample=48000,apad[vo];[1:a]aresample=48000,volume=0.20[mu];[vo]asplit[v1][v2];"
+    # Voz: fuera graves que retumban, menos «caja» (280 Hz), más claridad (3,2 kHz), eses más suaves y una
+    # compresión ligera para que suene pareja; remuestreo de calidad (la voz sale de Piper a 22 kHz).
+    voz_fx = ("highpass=f=75,equalizer=f=280:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1:g=2.5,"
+              "deesser=i=0.4:m=0.5:f=0.5,acompressor=threshold=-22dB:ratio=2.5:attack=6:release=150:makeup=1.5,"
+              "aresample=48000:resampler=soxr")
+    filt = (f"[0:a]{voz_fx},apad[vo];[1:a]aresample=48000,volume=0.20[mu];[vo]asplit[v1][v2];"
             "[mu][v1]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=450[duck];"
             f"[v2][duck]amix=inputs=2:normalize=0,atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5:LRA=11[out]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", voz, "-i", mus, "-filter_complex", filt,
@@ -591,8 +626,9 @@ def textos_short(g, ctx, S, hashtags, tags, largo):
     p2 = [S.get("titulo") or g.get("titulo"), "", S.get("descripcion", "").strip(), ""]
     p2 += [f"🎬 Vídeo completo en el canal: {largo}", ""] if largo else \
           [f"🔔 Suscríbete a {C.CANAL.title()}: una curiosidad nueva cada día.", ""]
-    if g.get("fuentes"):
-        p2 += ["📚 Fuentes", *fuentes_txt(g), ""]
+    fu = {"fuentes": S["fuentes"]} if S.get("fuentes") else g
+    if fu.get("fuentes"):
+        p2 += ["📚 Fuentes", *fuentes_txt(fu), ""]
     if cr2:
         p2 += ["📷 Imágenes", *cr2, ""]
     p2 += [ht]

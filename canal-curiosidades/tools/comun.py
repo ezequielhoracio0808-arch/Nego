@@ -110,7 +110,7 @@ def tts(text, path, extra_pron=None):
     if not os.path.exists(path):
         subprocess.run([sys.executable, "-m", "piper", "-m", voz_path(), "-f", path,
                         "--length-scale", str(CFG["voz"].get("velocidad", 1.0)),
-                        "--sentence-silence", "0.1"],
+                        "--sentence-silence", "0.1", "--no-normalize"],
                        input=pronunciar(text, extra_pron).encode(), check=True, capture_output=True)
     with wave.open(path) as w:
         return w.getnframes() / w.getframerate()

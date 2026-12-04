@@ -328,6 +328,16 @@
     "narracion": "¿Alquilarías un amigo para tu mascota?",
     "imagen": "File:Cochon d'Inde (Cavia porcellus) (1).jpg"
    }
+  ],
+  "fuentes": [
+   {
+    "titulo": "The World (PRI) — Rent a guinea pig in Switzerland",
+    "url": "https://www.pri.org/stories/2011-09-21/rent-guinea-pig-switzerland"
+   },
+   {
+    "titulo": "Mental Floss — It's illegal to own only one guinea pig in Switzerland",
+    "url": "https://www.mentalfloss.com/animals/pets/its-illegal-own-single-guinea-pig-switzerland"
+   }
   ]
  }
 }
