@@ -54,6 +54,9 @@ def get(url, **kw):
             print(f"     (la API de Commons pide esperar {espera // 60} min: paso a sus páginas web)", flush=True)
             API_BLOQUEADA = True
             return r
+        if "upload.wikimedia.org" in url and espera > 900:
+            print(f"     (Wikimedia pide esperar {espera // 60} min para este archivo: lo salto)", flush=True)
+            return r
         print(f"     (Wikimedia pide esperar: {espera}s)", flush=True)
         time.sleep(min(espera, 7200) + 2)  # respetar la espera completa: reintentar antes alarga el bloqueo
     return r
