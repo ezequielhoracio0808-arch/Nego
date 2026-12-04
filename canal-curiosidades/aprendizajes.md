@@ -43,7 +43,8 @@ Datos de cada vídeo en `rendimiento.json`. Para verlos: `python3 tools/rendimie
 
 ## Pruebas pendientes (una cada 3 Shorts)
 - [en curso] Animales con «¿Sabías que…?»: Short de la medusa inmortal (borrador del 30/11).
-- [ ] Voz latinoamericana (es_MX «ald» o es_AR «daniela») frente a la voz de España.
+- [en curso] Voz mexicana (es_MX «ald»), pedida por el usuario el 1/12: todo lo producido desde el 4/12 la usa. Comparar
+  visitas por hora y % visto con los Shorts de la voz de España (hasta el 30/11).
 - [ ] Gancho en forma de pregunta frente a afirmación.
 - [ ] Shorts más cortos (unos 25 s) frente a 35 s.
 - [ ] Serie numerada: «Lugares prohibidos del mundo #1, #2…».

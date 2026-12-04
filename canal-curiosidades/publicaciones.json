@@ -83,82 +83,87 @@
    "id": "2026-11-28-lugares-prohibidos",
    "formato": "short",
    "titulo": "La isla que NACIÓ en 1963 y donde está PROHIBIDO poner un pie 🌋 #shorts",
-   "publicar": "2026-12-01T13:00:00+01:00",
+   "publicar": "2026-12-04T12:00:00-03:00",
    "vidiq_post": "17e4159b-ab0d-4f72-ad75-d04599d1ca6d",
-   "revision": "06434812",
-   "estado": "borrador",
-   "subir_el": "2026-12-01"
+   "revision": "64376464",
+   "estado": "aprobado",
+   "subir_el": "2026-12-04"
   },
   {
    "id": "2026-11-28-lugares-prohibidos",
    "formato": "video",
    "titulo": "10 LUGARES PROHIBIDOS que NUNCA podrás visitar",
-   "publicar": "2026-12-01T18:00:00+01:00",
+   "publicar": "2026-12-04T19:00:00-03:00",
    "vidiq_post": "afe49b06-7765-4548-9a84-c3423c197e1a",
-   "revision": "50d6afd9",
-   "estado": "borrador",
-   "subir_el": "2026-12-01"
+   "revision": "65f23a3a",
+   "estado": "aprobado",
+   "subir_el": "2026-12-04"
   },
   {
    "id": "2026-11-27-s06-whittier",
    "formato": "short",
    "titulo": "El pueblo donde casi TODOS viven en el MISMO EDIFICIO 🏢 #shorts",
-   "publicar": "2026-12-01T21:00:00+01:00",
+   "publicar": "2026-12-04T17:00:00-03:00",
    "vidiq_post": "f687f97c-e52c-437d-bd64-a729817904d6",
-   "revision": "28dc4535",
+   "revision": "50712acc",
    "estado": "aprobado",
-   "subir_el": "2026-12-01",
-   "nota": "1/12: vidIQ pide verificar de nuevo la conexión con YouTube; publicar en cuanto el usuario la verifique."
+   "subir_el": "2026-12-04",
+   "nota": "4/12: aprobado; vidIQ pide verificar de nuevo YouTube antes de publicar."
   },
   {
    "id": "2026-11-30-animales-otro-planeta",
    "formato": "short",
    "titulo": "¿Sabías que esta medusa NO MUERE de vieja? 🌊 #shorts",
-   "publicar": "2026-12-02T13:00:00+01:00",
+   "publicar": "2026-12-05T12:00:00-03:00",
    "vidiq_post": "58dc9c89-669d-49e6-a531-d48d2756518e",
    "revision": "d86c82fe",
-   "estado": "borrador",
-   "subir_el": "2026-12-02"
+   "estado": "aprobado",
+   "subir_el": "2026-12-05",
+   "nota": "Aprobado el 1/12. Falta mover el borrador a esta hora (draft_update) y publicar la revisión nueva."
   },
   {
    "id": "2026-11-30-animales-otro-planeta",
    "formato": "video",
    "titulo": "12 ANIMALES que parecen de OTRO PLANETA (y son reales)",
-   "publicar": "2026-12-02T18:00:00+01:00",
+   "publicar": "2026-12-05T19:00:00-03:00",
    "vidiq_post": "a1bf31a8-f617-4cf0-b709-4deacc9c51f6",
    "revision": "1fb264c8",
-   "estado": "borrador",
-   "subir_el": "2026-12-02"
+   "estado": "aprobado",
+   "subir_el": "2026-12-05",
+   "nota": "Aprobado el 1/12. Falta mover el borrador a esta hora (draft_update) y publicar la revisión nueva."
   },
   {
    "id": "2026-11-27-s04-isla-faisanes",
    "formato": "short",
    "titulo": "La isla que es de ESPAÑA y de FRANCIA (por turnos) 🇪🇸🇫🇷 #shorts",
-   "publicar": "2026-12-02T21:00:00+01:00",
+   "publicar": "2026-12-05T17:00:00-03:00",
    "vidiq_post": "f9a5b78c-06b7-4009-a6da-726b2d4302e7",
    "revision": "1203465c",
    "estado": "aprobado",
-   "subir_el": "2026-12-02"
+   "subir_el": "2026-12-05",
+   "nota": "Mover el borrador a esta hora antes de publicar."
   },
   {
    "id": "2026-11-27-s09-vaticano",
    "formato": "short",
    "titulo": "El país del que NO eres ciudadano aunque nazcas allí 🇻🇦 #shorts",
-   "publicar": "2026-12-03T21:00:00+01:00",
+   "publicar": "2026-12-06T17:00:00-03:00",
    "vidiq_post": "226151c5-b0ab-46ab-889e-a59d8fa85f6e",
    "revision": "33d88e5d",
    "estado": "aprobado",
-   "subir_el": "2026-12-03"
+   "subir_el": "2026-12-06",
+   "nota": "Mover el borrador a esta hora antes de publicar."
   },
   {
    "id": "2026-11-27-s07-coober-pedy",
    "formato": "short",
    "titulo": "El pueblo de Australia donde la gente vive BAJO TIERRA 🏜️ #shorts",
-   "publicar": "2026-12-04T21:00:00+01:00",
+   "publicar": "2026-12-07T17:00:00-03:00",
    "vidiq_post": "ef8bf71a-c01a-4c4b-a677-f4a16fcdc1c6",
    "revision": "6913d4dd",
    "estado": "aprobado",
-   "subir_el": "2026-12-04"
+   "subir_el": "2026-12-07",
+   "nota": "Mover el borrador a esta hora antes de publicar."
   },
   {
    "id": "2026-11-27-s02-miyajima",
@@ -172,5 +177,5 @@
    "nota": "El usuario lo subió a mano (333 visitas el 30/11). No publicar el borrador de vidIQ: saldría duplicado."
   }
  ],
- "notas": "Plan gratuito de vidIQ: 3 subidas a YouTube al día (se reinicia a medianoche del Pacífico, las 9:00 en España). Cada día: vídeo + Short del día y 1 Short pendiente. Estados: borrador (falta el «sí»), aprobado (con «sí», se sube el día subir_el), programado (ya en YouTube, sale a su hora), subido a mano."
+ "notas": "Horas de Argentina (UTC−3): Short del día 12:00, Short pendiente 17:00, vídeo 19:00. Plan gratuito de vidIQ: 3 subidas a YouTube al día (se reinicia a medianoche del Pacífico, las 5:00 en Argentina). Estados: borrador (falta el «sí»), aprobado (con «sí», se sube el día subir_el; si su hora ya pasó, se mueve con draft_update y se publica la revisión nueva), programado (ya en YouTube, sale a su hora), subido a mano."
 }

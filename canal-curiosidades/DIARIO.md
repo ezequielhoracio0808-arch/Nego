@@ -16,11 +16,11 @@ puede subir (vidIQ gratis: 3 subidas al día).
 
 ```bash
 cd canal-curiosidades
-FECHA=$(TZ=Europe/Madrid date +%F)
+FECHA=$(TZ=America/Argentina/Buenos_Aires date +%F)
 ls guiones/$FECHA-* 2>/dev/null && echo "YA HAY VÍDEO HOY"   # si ya existe, para aquí: no hagas otro
 python3 -c "import piper" 2>/dev/null || pip install piper-tts
 ```
-La voz (`es_ES-davefx-medium`) se descarga sola en `~/.cache/piper-voces/` si no está.
+La voz mexicana (`es_MX-ald-medium`, desde el 4/12) se descarga sola en `~/.cache/piper-voces/` si no está.
 
 ## 1. Investigar qué funciona
 ```bash
@@ -109,7 +109,9 @@ Cada escena tiene `titulo` (en pantalla, MAYÚSCULAS, ≤ 28 caracteres), `capit
 
 **Antes de escribir, lee `aprendizajes.md`:** su receta (gancho, duración, título, final) manda sobre lo de abajo.
 
-**Estilo:** español de España, frases cortas, tono de conversación, sin relleno.
+**Estilo:** español neutro de Latinoamérica (el público es sobre todo argentino, de EE. UU. y de México): «ustedes» y
+nunca «vosotros», nada de palabras solo de España («chaval», «móvil», «coger», «vale»), frases cortas, tono de conversación,
+sin relleno. La voz es mexicana: escribe como se habla allí y no como en España.
 - **Escena 1 = gancho** (menos de 15 s): el dato más sorprendente y una promesa («quédate hasta el final porque…»). Cumple la promesa.
 - Mete una pregunta o un giro cada 3–4 escenas para que la gente no se vaya.
 - **Última escena:** pregunta para los comentarios y «suscríbete a Dato Oculto: cada día, una curiosidad nueva».
@@ -148,13 +150,13 @@ Los `.mp4` no van a git (los excluye `.gitignore`). Se entregan con **SendUserFi
 `video.mp4`, `short.mp4` y `miniatura.jpg`. **Haz el push antes del paso 7**: la miniatura se le pasa a vidIQ desde GitHub.
 
 ## 7. Subir a YouTube con vidIQ (si el conector está disponible)
-El usuario lo quiere así: **públicos y programados**, el vídeo a las **18:00** y el Short a las **13:00** (hora de España,
-`Europe/Madrid`). Subir a YouTube con vidIQ **no gasta créditos**. Lo que está previsto se apunta en `publicaciones.json`.
-**Límite del plan gratuito de vidIQ: 3 subidas a YouTube al día**, que se reinician a medianoche del Pacífico (las 9:00 en
-España; por eso la tarea se ejecuta a las 9:17). Cuenta cuando se publica, no cuando se crea el borrador. Cada día: el vídeo
-y el Short del día (2) y, como mucho, 1 Short pendiente (`estado: "aprobado"` con `subir_el` de hoy).
+El usuario lo quiere así: **públicos y programados**, el vídeo a las **19:00** y el Short a las **12:00** (hora de **Argentina**,
+`America/Argentina/Buenos_Aires`, UTC−3 todo el año). Subir a YouTube con vidIQ **no gasta créditos**. Lo que está previsto se apunta en `publicaciones.json`.
+**Límite del plan gratuito de vidIQ: 3 subidas a YouTube al día**, que se reinician a medianoche del Pacífico (las 5:00 en
+Argentina, las 4:00 cuando EE. UU. tiene horario de verano; por eso la tarea se ejecuta a las 0:17 del Pacífico). Cuenta cuando se publica, no cuando se crea el borrador. Cada día: el vídeo
+y el Short del día (2) y, como mucho, 1 Short pendiente (`estado: "aprobado"` con `subir_el` de hoy), que va a las **17:00**.
 1. **Horas libres.** Mira `publicaciones.json`. El vídeo va al **primer día, empezando por hoy, sin otro vídeo
-   (`formato: video`) a las 18:00**. El Short va a la **primera hora de las 13:00 libre**. Nunca programes nada en el pasado.
+   (`formato: video`) a las 19:00**. El Short va a la **primera hora de las 12:00 libre**. Nunca programes nada en el pasado.
 2. **Cuenta.** `vidiq_social_account_list` (platform YOUTUBE). El `platformAccountId` del canal es el de `publicaciones.json`.
 3. **Miniatura.** `vidiq_upload_image` con `image` =
    `https://raw.githubusercontent.com/ezequielhoracio0808-arch/Nego/<rama>/canal-curiosidades/salida/<id>/miniatura.jpg`.
@@ -168,7 +170,7 @@ y el Short del día (2) y, como mucho, 1 Short pendiente (`estado: "aprobado"` c
    - `title`: la primera línea de `descripcion.txt` o `descripcion-short.txt`;
    - `text`: el resto del archivo, sin la línea «Etiquetas:»;
    - `tags`: `etiquetas` del guion;
-   - `categoryId`: 27; `privacyStatus`: `public`; `publishAt`: la hora del punto 1, con `+01:00` o `+02:00` según el horario;
+   - `categoryId`: 27; `privacyStatus`: `public`; `publishAt`: la hora del punto 1, siempre con `-03:00` (por ejemplo `2026-12-05T19:00:00-03:00`);
    - el vídeo largo lleva además `thumbnailImageId`.
 6. **Apúntalo** en `publicaciones.json` con `estado: "borrador"` (con `vidiq_post` y `revision`), haz commit y push.
 7. **Pide el visto bueno.** vidIQ solo publica cuando el usuario lo aprueba después de ver el borrador. Así que **no llames
@@ -186,11 +188,11 @@ Termina con un resumen breve en español:
 - el título (y, si es día de prueba, qué se prueba),
 - qué revisar (pronunciación de nombres raros y cualquier dato con matices),
 - los borradores de YouTube con su hora, y la pregunta: «¿Los programo? Responde **sí**».
-  Sin conector de vidIQ: cuándo publicar a mano (vídeo a las 18:00 y Short a las 13:00).
+  Sin conector de vidIQ: cuándo publicar a mano (vídeo a las 19:00 y Short a las 12:00, hora de Argentina).
 
 ## Domingos: recopilación semanal (25–30 min)
-Los domingos no se hace vídeo nuevo, sino una recopilación de **los 3 vídeos largos de la semana (lunes a sábado) con más
-visitas por hora**, según `python3 tools/rendimiento.py informe`. Si aún no hay datos, se usan los 3 más recientes.
+Los domingos no se hace vídeo nuevo, sino una recopilación de **los 3 vídeos largos con más visitas por hora que lleven
+al menos 6 días publicados** (si no hay 3, ese domingo se hace un vídeo normal; la primera recopilación, el 13/12), según `python3 tools/rendimiento.py informe`. Si aún no hay datos, se usan los 3 más recientes.
 Lo que ya está verificado no hay que volver a comprobarlo, y las fotos ya están descargadas.
 1. Escribe la receta en `trabajo/receta-$FECHA.json` (ver `tools/recopilar.py`). Lleva:
    - `id`: `$FECHA-recopilacion-<slug>`;
@@ -203,6 +205,6 @@ Lo que ya está verificado no hay que volver a comprobarlo, y las fotos ya está
 3. Revisa los fotogramas, la miniatura y la duración (25–30 min; si se queda corta, añade un cuarto vídeo).
 4. El Short del domingo es un **Short suelto nuevo** (`guiones/shorts/$FECHA-s01-<slug>.json`, como los del 27/11),
    sobre un tema que siga la receta de `aprendizajes.md`.
-5. Súbelos como cualquier día (paso 7): la recopilación a las 18:00 y el Short a las 13:00. La recopilación lleva un
+5. Súbelos como cualquier día (paso 7): la recopilación a las 19:00 y el Short a las 12:00 (hora de Argentina). La recopilación lleva un
    `comentario-fijado.txt` con los créditos de las fotos: recuérdaselo al usuario.
 
