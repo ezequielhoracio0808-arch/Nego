@@ -176,6 +176,26 @@
    "subir_el": "2026-12-05",
    "nota": "El usuario lo subió a mano (333 visitas el 30/11). No publicar el borrador de vidIQ: saldría duplicado. URL deducida por las visitas (332 en analítica; 333 en la captura). Hora de subida aproximada (antes del 30/11).",
    "url": "https://www.youtube.com/watch?v=Gm8pKbUEORQ"
+  },
+  {
+   "id": "2026-12-04-cosas-prohibidas-paises",
+   "formato": "short",
+   "titulo": "El país donde está PROHIBIDO tener UN SOLO cobayo 🐹 #shorts",
+   "publicar": "2026-12-06T12:00:00-03:00",
+   "vidiq_post": "95471cba-f3af-4225-a020-58a41c6243a3",
+   "revision": "e8f4aa1b",
+   "estado": "borrador",
+   "subir_el": "2026-12-06"
+  },
+  {
+   "id": "2026-12-04-cosas-prohibidas-paises",
+   "formato": "video",
+   "titulo": "10 cosas NORMALES que están PROHIBIDAS en otros países",
+   "publicar": "2026-12-06T19:00:00-03:00",
+   "vidiq_post": "19a8d0a6-665b-47c6-92bb-52ef801a7dea",
+   "revision": "942f4418",
+   "estado": "borrador",
+   "subir_el": "2026-12-06"
   }
  ],
  "notas": "Horas de Argentina (UTC−3): Short del día 12:00, Short pendiente 17:00, vídeo 19:00. Plan gratuito de vidIQ: 3 subidas a YouTube al día (se reinicia a medianoche del Pacífico, las 5:00 en Argentina). Estados: borrador (falta el «sí»), aprobado (con «sí», se sube el día subir_el; si su hora ya pasó, se mueve con draft_update y se publica la revisión nueva), programado (ya en YouTube, sale a su hora), subido a mano."
