@@ -310,7 +310,8 @@
   {
    "titulo": "BOSTON",
    "narracion": "Pero en Boston fueron todavía más lejos. En 1659, la colonia de Massachusetts aprobó una ley que multaba con cinco chelines a cualquiera que festejara la Navidad, ya fuera dejando de trabajar, haciendo un banquete o de cualquier otra forma.",
-   "imagen": "File:Boston Common in the Winter (53816489671).jpg"
+   "imagen": "File:Boston Common in the Winter (53816489671).jpg",
+   "capitulo": "Boston: una multa por festejar"
   },
   {
    "narracion": "Esa ley duró veintidós años, hasta 1681. Y en Massachusetts, la Navidad no fue feriado oficial hasta 1856. Así que este mes, cuando armes el árbol y te sientes a cenar con tu familia, acuérdate: hubo un tiempo en que eso te podía costar una multa.",
@@ -337,7 +338,7 @@
     "imagen": "File:Boston Common in the Winter (53816489671).jpg"
    },
    {
-    "narracion": "Es Boston, en Estados Unidos. En 1659, sus gobernantes puritanos decían que la Navidad no aparecía en la Biblia y que era solo una excusa para emborracharse y hacer desorden.",
+    "narracion": "Es Boston, en Estados Unidos. En 1659, sus gobernantes puritanos decían que la Navidad no aparecía en la Biblia y que era una excusa para emborracharse.",
     "imagen": "File:Puritans-drinking-from-pewter-mugs-in-colonial-massachusetts.jpg"
    },
    {
