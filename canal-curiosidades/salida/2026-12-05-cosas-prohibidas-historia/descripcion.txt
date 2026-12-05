@@ -18,32 +18,32 @@ Diez cosas normales que alguna vez estuvieron prohibidas, de menos a más: el pi
 8:54 ¿Cuál te parece más absurda?
 
 📚 Fuentes
-• History.com — That time America outlawed pinball: https://www.history.com/news/that-time-america-outlawed-pinball
-• Atlas Obscura — The war on pinball: https://atlasobscura.com/articles/the-war-on-pinball
-• Smithsonian — Illegal in Iceland: quirky bans: https://www.smithsonianmag.com/travel/illegal-in-iceland-180957521/
-• Culture Trip — Unusual bans from Iceland: https://theculturetrip.com/articles/x-unusual-bans-from-iceland-that-you-didnt-know-about
-• Global Voices — You can now legally dance the night away in Japan: https://globalvoices.org/2015/07/03/you-can-now-legally-dance-the-night-away-in-japan/
-• Time Out Tokyo — Can't stop the dance: https://www.timeout.com/tokyo/nightlife/cant-stop-the-dance
-• Papers Past — Vulgar dances (Berlín, noviembre de 1913): https://paperspast.natlib.govt.nz/newspapers/ESD19131119.2.70
-• New England Historical Society — 1913, the year of the great tango controversy: https://newenglandhistoricalsociety.com/1913-year-of-tango/
-• Atlas Obscura — In Istanbul, drinking coffee in public was once punishable by death: https://www.atlasobscura.com/articles/was-coffee-ever-illegal
-• Popular Science — 4 times drinking coffee was illegal: https://www.popsci.com/health/coffee-ban-history/
-• NPR — Parisian women now officially allowed to wear pants: https://www.npr.org/sections/thetwo-way/2013/02/08/171084568/parisian-women-now-officially-allowed-to-wear-pants
-• Smithsonian — Parisian women legally allowed to wear pants for the first time in 200 years: https://www.smithsonianmag.com/smart-news/parisian-women-legally-allowed-to-wear-pants-for-the-first-time-in-200-years-11848690/
-• History.com — Prohibition ends (5 de diciembre de 1933): https://www.history.com/this-day-in-history/december-5/prohibition-ends
-• National Constitution Center — Five interesting facts about Prohibition's end in 1933: https://constitutioncenter.org/blog/five-interesting-facts-about-prohibitions-end-in-1933
-• VOA — Iceland celebrates 30 years since end of beer ban: https://learningenglish.voanews.com/a/happy-beer-day-iceland-marks-30th-anniversary-of-end-of-ban/4809730.html
-• Reykjavík Grapevine — Why was beer banned for 74 years?: https://grapevine.is/food-main/2025/09/29/beer-ban-years-why-was-beer-banned-for-74-years/
-• Londonist — Foul play: when London banned football: https://londonist.com/2014/09/foul-play-when-london-banned-football
-• IanVisits — The year football was banned in London: https://www.ianvisits.co.uk/articles/the-year-football-was-banned-in-london-25610
-• BFI — The forgotten history of women's football: https://www.bfi.org.uk/features/forgotten-history-womens-football
-• The FA — Kicking down barriers: https://www.thefa.com/womens-girls-football/heritage/kicking-down-barriers
-• Lance — Decreto-Lei que proibiu o futebol feminino completa 80 anos: https://www.lance.com.br/futebol-nacional/anos-proibicao-futebol-feminino.html
-• Memórias Reveladas (gov.br) — O futebol feminino já foi proibido no Brasil: https://www.gov.br/memoriasreveladas/pt-br/assuntos/noticias/bau-da-politica-o-futebol-feminino-ja-foi-proibido-no-brasil-e-a-politica-tem-tudo-a-ver-com-isso
-• National Army Museum — Christmas in the British Civil Wars: https://www.nam.ac.uk/explore/war-christmas
-• IALS (University of London) — On this day, 25 December 1647: Christmas was cancelled: https://ials.blogs.sas.ac.uk/2021/12/22/on-this-day-25-december-1647-christmas-was-cancelled/
-• History.com — When Massachusetts banned Christmas: https://www.history.com/news/when-massachusetts-banned-christmas
-• Harvard Divinity School — When Boston banned Christmas: https://hds.harvard.edu/news/2021/12/15/when-boston-banned-christmas
+• History.com: https://www.history.com/news/that-time-america-outlawed-pinball
+• Atlas Obscura: https://atlasobscura.com/articles/the-war-on-pinball
+• Smithsonian: https://www.smithsonianmag.com/travel/illegal-in-iceland-180957521/
+• Culture Trip: https://theculturetrip.com/articles/x-unusual-bans-from-iceland-that-you-didnt-know-about
+• Global Voices: https://globalvoices.org/2015/07/03/you-can-now-legally-dance-the-night-away-in-japan/
+• Time Out Tokyo: https://www.timeout.com/tokyo/nightlife/cant-stop-the-dance
+• Papers Past: https://paperspast.natlib.govt.nz/newspapers/ESD19131119.2.70
+• New England Historical Society: https://newenglandhistoricalsociety.com/1913-year-of-tango/
+• Atlas Obscura: https://www.atlasobscura.com/articles/was-coffee-ever-illegal
+• Popular Science: https://www.popsci.com/health/coffee-ban-history/
+• NPR: https://www.npr.org/sections/thetwo-way/2013/02/08/171084568/parisian-women-now-officially-allowed-to-wear-pants
+• Smithsonian: https://www.smithsonianmag.com/smart-news/parisian-women-legally-allowed-to-wear-pants-for-the-first-time-in-200-years-11848690/
+• History.com: https://www.history.com/this-day-in-history/december-5/prohibition-ends
+• National Constitution Center: https://constitutioncenter.org/blog/five-interesting-facts-about-prohibitions-end-in-1933
+• VOA: https://learningenglish.voanews.com/a/happy-beer-day-iceland-marks-30th-anniversary-of-end-of-ban/4809730.html
+• Reykjavík Grapevine: https://grapevine.is/food-main/2025/09/29/beer-ban-years-why-was-beer-banned-for-74-years/
+• Londonist: https://londonist.com/2014/09/foul-play-when-london-banned-football
+• IanVisits: https://www.ianvisits.co.uk/articles/the-year-football-was-banned-in-london-25610
+• BFI: https://www.bfi.org.uk/features/forgotten-history-womens-football
+• The FA: https://www.thefa.com/womens-girls-football/heritage/kicking-down-barriers
+• Lance: https://www.lance.com.br/futebol-nacional/anos-proibicao-futebol-feminino.html
+• Memórias Reveladas (gov.br): https://www.gov.br/memoriasreveladas/pt-br/assuntos/noticias/bau-da-politica-o-futebol-feminino-ja-foi-proibido-no-brasil-e-a-politica-tem-tudo-a-ver-com-isso
+• National Army Museum: https://www.nam.ac.uk/explore/war-christmas
+• IALS (University of London): https://ials.blogs.sas.ac.uk/2021/12/22/on-this-day-25-december-1647-christmas-was-cancelled/
+• History.com: https://www.history.com/news/when-massachusetts-banned-christmas
+• Harvard Divinity School: https://hds.harvard.edu/news/2021/12/15/when-boston-banned-christmas
 
 📷 35 fotos de Wikimedia Commons con licencia libre (CC BY, CC BY-SA, CC0 o dominio público). Autor, licencia y enlace de cada una en el comentario fijado.
 

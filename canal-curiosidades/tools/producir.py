@@ -569,15 +569,33 @@ def creditos_txt(g, ctx, escenas):
         _, c = ctx["img"](spec)
         if c and c["titulo"] not in vistos:
             vistos.add(c["titulo"])
-            out.append(f"• {c['titulo'].replace('File:', '')} — {c['autor']} · {c['licencia']} · {c['pagina']}")
+            out.append(f"• {c['titulo'].replace('File:', '')} — {autor_limpio(c['autor'])} · {c['licencia']} · {c['pagina']}")
     return out
 
 
-def fuentes_txt(g):
+def autor_limpio(a):
+    """Commons a veces da «Unknown authorUnknown author» o el nombre repetido dos veces."""
+    a = (a or "").strip()
+    n = len(a)
+    if n % 2 == 0 and n and a[:n // 2] == a[n // 2:]:
+        a = a[:n // 2].strip()
+    return "Autor desconocido" if a.lower() in ("", "unknown author", "unknown", "anonymous") else a
+
+
+def fuentes_txt(g, corto=False):
+    """corto=True: solo el medio («History.com: url»), para que la descripción quepa en 5000 bytes."""
     out = []
     for f in g.get("fuentes", []):
-        out.append(f"• {f['titulo']}: {f['url']}" if isinstance(f, dict) else f"• {f}")
+        if isinstance(f, dict):
+            t = f["titulo"].split(" — ")[0] if corto else f["titulo"]
+            out.append(f"• {t}: {f['url']}")
+        else:
+            out.append(f"• {f}")
     return out
+
+
+def nbytes(s):
+    return len(s.encode("utf-8"))  # YouTube cuenta el límite de 5000 de la descripción en bytes, no en caracteres
 
 
 def textos(g, ctx):
@@ -612,11 +630,18 @@ def textos(g, ctx):
            "🎙️ Narración con voz sintética. Guion revisado con las fuentes de arriba.", "", hashtags]
     desc = "\n".join(partes + (["", "📷 Imágenes con licencia libre (Wikimedia Commons)", *cr] if cr else []) + pie).strip()
     fijado = os.path.join(out, "comentario-fijado.txt")
-    if len(desc) > 4900:  # YouTube admite 5000 caracteres: los créditos completos van al comentario fijado
+    if nbytes(desc) > 4900:  # YouTube admite 5000 bytes: los créditos completos van al comentario fijado
         open(fijado, "w", encoding="utf-8").write("\n".join(["📷 Créditos de las imágenes (Wikimedia Commons)", *cr]) + "\n")
-        desc = "\n".join(partes + ["", f"📷 {len(cr)} fotos de Wikimedia Commons con licencia libre (CC BY, CC BY-SA, CC0 o dominio público). "
-                                       "Autor, licencia y enlace de cada una en el comentario fijado."] + pie).strip()
-        print(f"Créditos de las fotos en comentario-fijado.txt (la descripción pasaba de 5000 caracteres)")
+        nota = ["", f"📷 {len(cr)} fotos de Wikimedia Commons con licencia libre (CC BY, CC BY-SA, CC0 o dominio público). "
+                    "Autor, licencia y enlace de cada una en el comentario fijado."]
+        desc = "\n".join(partes + nota + pie).strip()
+        if nbytes(desc) > 4900 and g.get("fuentes"):  # aún no cabe: fuentes con el nombre del medio solo
+            i = partes.index("📚 Fuentes")
+            partes = partes[:i + 1] + fuentes_txt(g, corto=True)
+            desc = "\n".join(partes + nota + pie).strip()
+        print(f"Créditos de las fotos en comentario-fijado.txt (la descripción pasaba de 5000 bytes)")
+        if nbytes(desc) > 5000:
+            print(f"AVISO: la descripción sigue teniendo {nbytes(desc)} bytes (máximo 5000): quita fuentes del guion")
     elif os.path.exists(fijado):
         os.remove(fijado)
     open(os.path.join(out, "descripcion.txt"), "w", encoding="utf-8").write(desc + "\n\nEtiquetas: " + ", ".join(tags) + "\n")
