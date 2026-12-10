@@ -10,7 +10,8 @@ suscriptores y llevan gente a los vídeos largos.
 
 ## 0. Preparar
 **Antes de nada: si en `publicaciones.json` hay 2 o más vídeos largos (`formato: video`) en `borrador` sin el «sí» del
-usuario, no hagas vídeo nuevo.** Pon los borradores en las horas libres de hoy (`vidiq_social_post_draft_update`),
+usuario, no hagas vídeo nuevo.** Tampoco si hay 2 o más vídeos largos `aprobado`s que no se pueden publicar porque vidIQ
+pide verificar YouTube. Pon los borradores en las horas libres de hoy (`vidiq_social_post_draft_update`),
 sube los Shorts aprobados que toquen y recuérdale que los tiene pendientes. Fabricar más solo acumula trabajo que no se
 puede subir (vidIQ gratis: 3 subidas al día).
 
@@ -178,6 +179,10 @@ y el Short del día (2) y, como mucho, 1 Short pendiente (`estado: "aprobado"` c
    cada borrador: cuenta, título, hora y coste (0). Cuando diga que sí, publica cada `postId` con su `revision`, cambia el
    `estado` a `"programado"`, guarda en `url` la `postUrl` de `vidiq_social_post_status` y haz commit. Si la hora ya ha pasado cuando responda, muévela a la siguiente hora libre con
    `vidiq_social_post_draft_update` y avísale.
+   **Verificación de YouTube.** Si publicar responde `verification_required`, dale el enlace y pídele que elija el canal
+   ElDatoOculto y marque todas las casillas. La verificación vale para la conexión de vidIQ que generó el enlace: si la
+   sesión se reinicia antes de que verifique, el enlace caduca y hace falta uno nuevo. Cuando diga que verificó, reintenta
+   enseguida; si sigue pidiéndolo, consulta `vidiq_authorize_with_youtube` y dale el enlace nuevo.
 8. **Comentario fijado.** Si existe `salida/<id>/comentario-fijado.txt`, recuérdale que lo pegue y lo fije, porque vidIQ
    no fija comentarios.
 
