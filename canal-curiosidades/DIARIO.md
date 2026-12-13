@@ -132,7 +132,7 @@ python3 tools/imagenes.py $FECHA
 Abre `trabajo/<id>/contacto.jpg` y **mira todas las fotos**: ¿cuadra cada foto con lo que dice su escena? ¿Hay alguna
 borrosa, con marcas de agua o con personas en primer plano? Para cambiar una, edita su `imagen` o usa `--forzar h3 s1`
 (h = vídeo, s = Short) y repite el comando. Solo se aceptan licencias que permiten uso comercial y modificación;
-la atribución va sola a la descripción y a la esquina del vídeo. Si Commons responde «429» (demasiadas peticiones),
+la atribución va sola a la esquina del vídeo y al comentario fijado. Si Commons responde «429» (demasiadas peticiones),
 el script espera y reintenta. Si sigue fallando, reutiliza fotos ya descargadas.
 
 ## 5. Producir
@@ -186,12 +186,15 @@ y el Short del día (2) y, como mucho, 1 Short pendiente (`estado: "aprobado"` c
    enseguida; si sigue pidiéndolo, consulta `vidiq_authorize_with_youtube` y dale el enlace nuevo.
    **Subir a mano.** Si el usuario prefiere subirlos él (lo eligió el 13/12), pon a los aprobados `estado: "subir a mano"`
    y su hora en `publicar` (nunca en el pasado; 12:00, 17:00 y 19:00 como siempre), ejecuta `python3 tools/paquete_manual.py`
-   y mándale con SendUserFile `subir-a-mano/LEEME.md`, cada `.txt` y sus archivos (`short.mp4` o `video.mp4`,
-   `miniatura.jpg` y `comentario-fijado.txt`). La descripción sale del borrador aprobado: si difiere de `salida/`, guarda el
+   y mándale con SendUserFile `subir-a-mano/LEEME.md`, cada `.txt` y su `short.mp4` o `video.mp4` (+ `miniatura.jpg`).
+   El comentario fijado ya va al final de cada `.txt`, y el script quita de la descripción fuentes y créditos.
+   La descripción sale del borrador aprobado: si difiere de `salida/`, guarda el
    texto del borrador (`vidiq_social_post_draft_get`) en `subir-a-mano/textos/<8 primeros caracteres del postId>.txt`.
    **Nunca publiques el borrador de vidIQ de algo en `subir a mano`**: saldría duplicado. Sus horas cuentan como ocupadas.
-8. **Comentario fijado.** Si existe `salida/<id>/comentario-fijado.txt`, recuérdale que lo pegue y lo fije, porque vidIQ
-   no fija comentarios.
+8. **Comentario fijado.** Las descripciones **no llevan fuentes ni créditos** (lo pidió el usuario el 13/12; las fuentes
+   quedan en el guion). Los créditos de las fotos, que las licencias CC exigen, van en `salida/<id>/comentario-fijado.txt`
+   (vídeo) y `comentario-fijado-short.txt` (Short): recuérdale que los pegue y los fije cuando ya estén publicados,
+   porque vidIQ no fija comentarios.
 
 ## 8. Resumen final
 Termina con un resumen breve en español:

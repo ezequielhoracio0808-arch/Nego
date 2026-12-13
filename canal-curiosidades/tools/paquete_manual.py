@@ -7,6 +7,7 @@ Si la entrada tiene «nota_subida», se añade al .txt. La descripción sale del
 (subir-a-mano/textos/<postId corto>.txt) si existe; si no, de salida/<id>/descripcion*.txt.
 """
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 
@@ -14,6 +15,31 @@ RAIZ = Path(__file__).resolve().parent.parent
 DEST = RAIZ / "subir-a-mano"
 
 ESTADO = "subir a mano"
+
+
+def limpiar(cuerpo):
+    """Quita de la descripción las fuentes, los créditos y la nota de la voz (el usuario no los quiere ahí desde el 13/12).
+
+    Devuelve (descripción limpia, créditos de las fotos que traía, para el comentario fijado)."""
+    fuera, creditos, bloque = [], [], None
+    for l in cuerpo.split("\n"):
+        if l.startswith("📚 Fuentes"):
+            bloque = "fuentes"
+            continue
+        if l.startswith("📷"):
+            bloque = "fotos"
+            continue
+        if l.startswith("🎙️"):
+            continue
+        if bloque and l.strip() == "":
+            bloque = None
+        if bloque == "fotos":
+            creditos.append(l)
+        if bloque:
+            continue
+        fuera.append(l)
+    texto = re.sub(r"\n{3,}", "\n\n", "\n".join(fuera)).strip()
+    return texto, creditos
 
 
 def partes(archivo):
@@ -44,12 +70,16 @@ def main():
         aprobado = DEST / "textos" / f"{post}.txt"
         if aprobado.exists():
             cuerpo = aprobado.read_text(encoding="utf-8").strip()
+        cuerpo, creditos = limpiar(cuerpo)
+        f_fijado = sal / ("comentario-fijado.txt" if formato == "video" else "comentario-fijado-short.txt")
+        if f_fijado.exists():
+            comentario = f_fijado.read_text(encoding="utf-8").strip()
+        elif creditos:
+            comentario = "\n".join(["📷 Créditos de las imágenes (Wikimedia Commons)", *creditos])
+        else:
+            comentario = ""
         video = sal / ("video.mp4" if formato == "video" else "short.mp4")
-        extras = []
-        if formato == "video":
-            extras.append(f"Miniatura: salida/{id_}/miniatura.jpg")
-            if (sal / "comentario-fijado.txt").exists():
-                extras.append(f"Comentario fijado (pégalo y fíjalo): salida/{id_}/comentario-fijado.txt")
+        extras = [f"Miniatura: salida/{id_}/miniatura.jpg"] if formato == "video" else []
         nombre = f"{n:02d}-{'video' if formato == 'video' else 'short'}-{id_}.txt"
         bloque = [
             f"HORA (Argentina): {hora}  ·  Programar como Público",
@@ -65,6 +95,8 @@ def main():
             "ETIQUETAS:",
             etiquetas or "(ninguna: déjalo vacío)",
         ]
+        if comentario:
+            bloque += ["", "COMENTARIO FIJADO (cuando ya esté publicado, coméntalo desde el canal y fíjalo):", comentario]
         if nota:
             bloque += ["", "NOTA: " + nota]
         (DEST / nombre).write_text("\n".join(bloque) + "\n", encoding="utf-8")
@@ -84,7 +116,9 @@ def main():
         "",
         "Después de subir cada uno:",
         "- **Shorts:** en «Vídeo relacionado» elige su vídeo largo (cuando ya exista).",
-        "- **Vídeos largos:** pega el comentario fijado y fíjalo; añade los Shorts a la pantalla final si quieres.",
+        "- **Comentario fijado:** cuando ya esté publicado, pega el comentario del final del .txt y fíjalo. Lleva los",
+        "  créditos de las fotos, que sus licencias obligan a citar (ya no van en la descripción).",
+        "- **Vídeos largos:** añade los Shorts a la pantalla final si quieres.",
         "- Pásame los enlaces y los apunto en `publicaciones.json`. **No hay que publicar los borradores de vidIQ**: saldrían duplicados.",
     ]
     (DEST / "LEEME.md").write_text("\n".join(leeme) + "\n", encoding="utf-8")

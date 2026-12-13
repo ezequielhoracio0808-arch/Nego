@@ -21,5 +21,7 @@ En YouTube Studio: **Crear → Subir vídeos**, pega título, descripción y eti
 
 Después de subir cada uno:
 - **Shorts:** en «Vídeo relacionado» elige su vídeo largo (cuando ya exista).
-- **Vídeos largos:** pega el comentario fijado y fíjalo; añade los Shorts a la pantalla final si quieres.
+- **Comentario fijado:** cuando ya esté publicado, pega el comentario del final del .txt y fíjalo. Lleva los
+  créditos de las fotos, que sus licencias obligan a citar (ya no van en la descripción).
+- **Vídeos largos:** añade los Shorts a la pantalla final si quieres.
 - Pásame los enlaces y los apunto en `publicaciones.json`. **No hay que publicar los borradores de vidIQ**: saldrían duplicados.
