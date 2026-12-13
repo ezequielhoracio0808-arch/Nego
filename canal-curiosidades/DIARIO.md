@@ -11,7 +11,7 @@ suscriptores y llevan gente a los vídeos largos.
 ## 0. Preparar
 **Antes de nada: si en `publicaciones.json` hay 2 o más vídeos largos (`formato: video`) en `borrador` sin el «sí» del
 usuario, no hagas vídeo nuevo.** Tampoco si hay 2 o más vídeos largos `aprobado`s que no se pueden publicar porque vidIQ
-pide verificar YouTube. Pon los borradores en las horas libres de hoy (`vidiq_social_post_draft_update`),
+pide verificar YouTube, ni si hay 2 o más vídeos largos en `subir a mano` sin `url` (el usuario aún no los ha subido). Pon los borradores en las horas libres de hoy (`vidiq_social_post_draft_update`),
 sube los Shorts aprobados que toquen y recuérdale que los tiene pendientes. Fabricar más solo acumula trabajo que no se
 puede subir (vidIQ gratis: 3 subidas al día).
 
@@ -48,7 +48,8 @@ python3 tools/investigar.py        # -> investigacion/$FECHA.md (+ .json)
 
 ## 1b. Analizar las visitas de lo publicado y aprender
 1. **Enlaces.** En `publicaciones.json`, a cada vídeo con `estado: "programado"` y sin `url`, ponle la `postUrl` que
-   devuelve `vidiq_social_post_status` con su `vidiq_post`.
+   devuelve `vidiq_social_post_status` con su `vidiq_post`. Los que están en `estado: "subir a mano"` los sube el usuario
+   en YouTube Studio: pídele los enlaces de los que ya pasaron su hora y, cuando los dé, pon `url` y `estado: "subido a mano"`.
 2. **Datos.** Hazlo los **días pares** (o si han pasado 2 días desde el último análisis) y solo si hay algún vídeo
    publicado hace 48 h o más. Llama una vez a `vidiq_channel_analytics`, que gasta 5 créditos:
    - `channelId`: el de `publicaciones.json`; `dimensions`: `["video"]`; `startDate`: 2026-11-27; `endDate`: hoy; `maxResults`: 200;
@@ -183,6 +184,12 @@ y el Short del día (2) y, como mucho, 1 Short pendiente (`estado: "aprobado"` c
    ElDatoOculto y marque todas las casillas. La verificación vale para la conexión de vidIQ que generó el enlace: si la
    sesión se reinicia antes de que verifique, el enlace caduca y hace falta uno nuevo. Cuando diga que verificó, reintenta
    enseguida; si sigue pidiéndolo, consulta `vidiq_authorize_with_youtube` y dale el enlace nuevo.
+   **Subir a mano.** Si el usuario prefiere subirlos él (lo eligió el 13/12), pon a los aprobados `estado: "subir a mano"`
+   y su hora en `publicar` (nunca en el pasado; 12:00, 17:00 y 19:00 como siempre), ejecuta `python3 tools/paquete_manual.py`
+   y mándale con SendUserFile `subir-a-mano/LEEME.md`, cada `.txt` y sus archivos (`short.mp4` o `video.mp4`,
+   `miniatura.jpg` y `comentario-fijado.txt`). La descripción sale del borrador aprobado: si difiere de `salida/`, guarda el
+   texto del borrador (`vidiq_social_post_draft_get`) en `subir-a-mano/textos/<8 primeros caracteres del postId>.txt`.
+   **Nunca publiques el borrador de vidIQ de algo en `subir a mano`**: saldría duplicado. Sus horas cuentan como ocupadas.
 8. **Comentario fijado.** Si existe `salida/<id>/comentario-fijado.txt`, recuérdale que lo pegue y lo fije, porque vidIQ
    no fija comentarios.
 
