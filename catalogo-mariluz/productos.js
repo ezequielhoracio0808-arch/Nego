@@ -10,7 +10,7 @@ window.CATALOGO = {
   // Descuento por cantidad: se cuentan TODAS las unidades del pedido (perfumes, decants, fundas, lo que sea),
   // menos los productos con sinDescuento: true (los combos, que ya tienen precio cerrado).
   // Con "desde" productos o más, se descuenta "porcentaje" % a todo el pedido.
-  descuento: { desde: 10, porcentaje: 10 },
+  descuento: { desde: 10, porcentaje: 10 }, // porcentaje 0 = sin descuento por cantidad
 
   categorias: [
     { id: "perfumes", nombre: "Perfumes", bajada: "Árabes, diseñador y nicho", secciones: [
@@ -32,6 +32,9 @@ window.CATALOGO = {
       { id: "proteccion", nombre: "Vidrios y protectores" },
       { id: "carga", nombre: "Cargadores y cables" },
       { id: "extras", nombre: "Extras" } ] },
+    { id: "joyeria", nombre: "Joyería y relojes", bajada: "Relojes, cadenas y pulseras", secciones: [
+      { id: "relojes", nombre: "Relojes" },
+      { id: "cadenas", nombre: "Cadenas y pulseras" } ] },
     { id: "mate", nombre: "Mate y termos", bajada: "Termos, mates y vasos" },
     { id: "otros", nombre: "Otros", bajada: "Joysticks, luces y tecnología", secciones: [
       { id: "joysticks", nombre: "Joysticks" },
@@ -115,6 +118,12 @@ window.CATALOGO = {
     { id: "hawas-glitz", cat: "perfumes", sec: "arabes", nombre: "Hawas Glitz", detalle: "Perfume 100 ml", precio: 60000, para: "ella", aroma: "dulce", foto: "hawas-glitz.webp", ocasiones: ["noche","cita","especial"] },
     { id: "hawas-ice", cat: "perfumes", sec: "arabes", nombre: "Hawas Ice", detalle: "Perfume 100 ml", precio: 53000, para: "el", aroma: "fresco", foto: "hawas-ice.webp", destacado: 9, ocasiones: ["dia","oficina","verano","regalo"] },
     { id: "hawas-kobra", cat: "perfumes", sec: "arabes", nombre: "Hawas Kobra", detalle: "Perfume 100 ml", precio: 60000, para: "el", aroma: "fresco", foto: "hawas-kobra.webp", ocasiones: ["dia","oficina"] },
+    { id: "hawas-black", cat: "perfumes", sec: "arabes", nombre: "Hawas Black", detalle: "Perfume 100 ml", precio: 61000, para: "el", aroma: "amaderado", foto: "hawas-black.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "hawas-pink", cat: "perfumes", sec: "arabes", nombre: "Hawas Pink", detalle: "Perfume 100 ml", precio: 61000, para: "ella", aroma: "dulce", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "rayhaan-elixir", cat: "perfumes", sec: "arabes", nombre: "Rayhaan Elixir", detalle: "Perfume 100 ml", precio: 50000, para: "unisex", aroma: "dulce", foto: "rayhaan-elixir.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "the-kingdom", cat: "perfumes", sec: "arabes", nombre: "Lattafa The Kingdom", detalle: "Perfume 100 ml", precio: 84000, para: "el", aroma: "amaderado", foto: "the-kingdom.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "tropical-vibes", cat: "perfumes", sec: "arabes", nombre: "Rayhaan Tropical Vibes", detalle: "Perfume 100 ml", precio: 51000, para: "unisex", aroma: "frutal", foto: "tropical-vibes.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "cdn-iconic-blue", cat: "perfumes", sec: "arabes", nombre: "Club de Nuit Iconic Blue", detalle: "Perfume 100 ml", precio: 86000, para: "el", aroma: "fresco", foto: "cdn-iconic-blue.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
     { id: "hawas-malibu", cat: "perfumes", sec: "arabes", nombre: "Hawas Malibu", detalle: "Perfume 100 ml", precio: 60000, para: "el", aroma: "frutal", foto: "hawas-malibu.webp", ocasiones: ["dia","oficina","cita","verano"] },
     { id: "hawas-verde", cat: "perfumes", sec: "arabes", nombre: "Hawas Verde", detalle: "Perfume 100 ml", precio: 55500, para: "el", foto: "hawas-verde.webp", ilustrativa: true, aroma: "fresco", ocasiones: ["dia", "oficina", "verano"] },
     { id: "her-confession", cat: "perfumes", sec: "arabes", nombre: "Her Confession", detalle: "Perfume 100 ml", precio: 71000, para: "ella", foto: "her-confession.webp", ilustrativa: true, aroma: "intenso", ocasiones: ["noche", "cita", "invierno", "especial"] },
@@ -144,7 +153,7 @@ window.CATALOGO = {
     { id: "fakhar-gris", cat: "perfumes", sec: "arabes", nombre: "Fakhar Gris", detalle: "Perfume 100 ml", precio: 60000, para: "unisex", nuevo: true, foto: "fakhar-gris.webp", ilustrativa: true, aroma: "fresco", ocasiones: ["dia", "oficina", "noche"] },
 
     // ── perfumes/disenador
-    { id: "one-million-lucky", cat: "perfumes", sec: "disenador", nombre: "1 Million Lucky", detalle: "Perfume 100 ml", precio: 39000, para: "el", aroma: "dulce", foto: "one-million-lucky.webp", ilustrativa: true, ocasiones: ["noche","cita","especial","regalo"] },
+    { id: "one-million-lucky", cat: "perfumes", sec: "disenador", nombre: "1 Million Lucky", detalle: "Perfume 100 ml", precio: 39000, para: "el", aroma: "dulce", foto: "one-million-lucky-p.webp", ocasiones: ["noche","cita","especial","regalo"] },
     { id: "n-212-men-nyc", cat: "perfumes", sec: "disenador", nombre: "212 Men NYC", detalle: "Perfume 100 ml", precio: 86000, para: "el", aroma: "fresco", foto: "n-212-men-nyc.jpeg", nuevo: true, ocasiones: ["dia","oficina","regalo"] },
     { id: "212-rose", cat: "perfumes", sec: "disenador", nombre: "212 Rose", detalle: "Perfume 100 ml", precio: 41500, para: "ella", aroma: "floral", foto: "212-rose.webp", destacado: 14, ocasiones: ["dia","oficina","noche","cita","verano","regalo"] },
     { id: "212-vip-black", cat: "perfumes", sec: "disenador", nombre: "212 VIP Black", detalle: "Perfume 100 ml", precio: 41500, para: "el", aroma: "dulce", foto: "212-vip-black.webp", ocasiones: ["noche","cita","especial","regalo"] },
@@ -158,19 +167,21 @@ window.CATALOGO = {
     { id: "azzaro-wanted-parfum", cat: "perfumes", sec: "disenador", nombre: "Azzaro The Most Wanted Parfum", detalle: "Perfume 100 ml", precio: 58000, para: "el", aroma: "dulce", foto: "azzaro-wanted-parfum.webp", ocasiones: ["noche","cita","invierno","especial","regalo"] },
     { id: "azzaro-wanted", cat: "perfumes", sec: "disenador", nombre: "Azzaro Wanted", detalle: "Perfume", precio: 58000, para: "el", aroma: "fresco", foto: "azzaro-wanted.webp", ocasiones: ["dia","oficina","noche","regalo"] },
     { id: "wanted-edp", cat: "perfumes", sec: "disenador", nombre: "Azzaro Wanted EDP", detalle: "Perfume 100 ml", precio: 58000, para: "el", aroma: "intenso", foto: "wanted-edp.jpeg", nuevo: true, ocasiones: ["dia","noche","cita","especial","regalo"] },
-    { id: "azzaro-wanted-tonic", cat: "perfumes", sec: "disenador", nombre: "Azzaro Wanted Tonic", detalle: "Perfume", precio: 54500, para: "el", foto: "azzaro-wanted-tonic.webp", ilustrativa: true, aroma: "fresco", ocasiones: ["dia", "oficina", "verano", "regalo"] },
+    { id: "azzaro-wanted-tonic", cat: "perfumes", sec: "disenador", nombre: "Azzaro Wanted Tonic", detalle: "Perfume", precio: 54500, para: "el", foto: "azzaro-wanted-tonic-p.webp", aroma: "fresco", ocasiones: ["dia", "oficina", "verano", "regalo"] },
     { id: "n-dior-sauvage-edt", cat: "perfumes", sec: "disenador", nombre: "Dior Sauvage EDT", detalle: "Perfume 100 ml", precio: 95500, para: "el", aroma: "fresco", foto: "n-dior-sauvage-edt.jpeg", destacado: 3, nuevo: true, ocasiones: ["dia","oficina","noche","especial","regalo"] },
     { id: "n-dior-sauvage-elixir", cat: "perfumes", sec: "disenador", nombre: "Dior Sauvage Elixir", detalle: "Perfume 100 ml", precio: 95500, para: "el", aroma: "intenso", foto: "n-dior-sauvage-elixir.jpeg", nuevo: true, ocasiones: ["noche","cita","invierno","especial","regalo"] },
     { id: "invictus", cat: "perfumes", sec: "disenador", nombre: "Invictus", detalle: "Perfume 100 ml", precio: 45000, para: "el", aroma: "fresco", foto: "invictus.webp", ocasiones: ["dia","oficina","verano","regalo"] },
     { id: "invictus-black", cat: "perfumes", sec: "disenador", nombre: "Invictus Black", detalle: "Perfume 100 ml", precio: 45000, para: "el", foto: "invictus-black.webp", ocasiones: ["noche","invierno","regalo"] },
     { id: "invictus-blanco", cat: "perfumes", sec: "disenador", nombre: "Invictus Blanco", detalle: "Perfume 100 ml", precio: 45000, para: "el", aroma: "fresco", foto: "invictus-blanco.jpeg", nuevo: true, ocasiones: ["dia","oficina","verano","regalo"] },
     { id: "n-invictus-edt", cat: "perfumes", sec: "disenador", nombre: "Invictus EDT", detalle: "Perfume 100 ml", precio: 74500, para: "el", aroma: "fresco", foto: "n-invictus-edt.jpeg", nuevo: true, ocasiones: ["dia","oficina","verano","regalo"] },
-    { id: "invictus-gris", cat: "perfumes", sec: "disenador", nombre: "Invictus Gris", detalle: "Perfume 100 ml", precio: 45000, para: "el", aroma: "fresco", nuevo: true, foto: "invictus-gris.webp", ilustrativa: true, ocasiones: ["dia","oficina","regalo"] },
+    { id: "invictus-gris", cat: "perfumes", sec: "disenador", nombre: "Invictus Gris", detalle: "Perfume 100 ml", precio: 45000, para: "el", aroma: "fresco", nuevo: true, foto: "invictus-gris-p.webp", ocasiones: ["dia","oficina","regalo"] },
     { id: "n-invictus-parfum", cat: "perfumes", sec: "disenador", nombre: "Invictus Parfum", detalle: "Perfume 100 ml", precio: 74500, para: "el", aroma: "fresco", foto: "n-invictus-parfum.jpeg", nuevo: true, ocasiones: ["dia","oficina","noche","especial","regalo"] },
     { id: "gaultier-divine", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Divine", detalle: "Perfume 100 ml", precio: 87500, para: "ella", foto: "gaultier-divine.webp", ilustrativa: true, aroma: "floral", ocasiones: ["dia", "cita", "verano", "regalo"] },
     { id: "le-beau", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Beau Le Parfum", detalle: "Perfume 100 ml", precio: 80000, para: "el", aroma: "dulce", foto: "le-beau.webp", ocasiones: ["noche","cita","especial","regalo"] },
     { id: "le-male-blue", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Male In Blue", detalle: "Perfume 100 ml", precio: 76500, para: "el", aroma: "fresco", foto: "le-male-blue.webp", ocasiones: ["dia","oficina","noche","regalo"] },
-    { id: "la-belle", cat: "perfumes", sec: "disenador", nombre: "Jean Paul La Belle", detalle: "Perfume 100 ml", precio: 75500, para: "ella", foto: "la-belle.webp", ilustrativa: true, aroma: "dulce", ocasiones: ["dia", "noche", "cita", "invierno", "regalo"] },
+    { id: "la-belle", cat: "perfumes", sec: "disenador", nombre: "Jean Paul La Belle", detalle: "Perfume 100 ml", precio: 75500, para: "ella", foto: "la-belle-p.webp", aroma: "dulce", ocasiones: ["dia", "noche", "cita", "invierno", "regalo"] },
+    { id: "la-belle-rosea", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier La Belle Rosea", detalle: "Perfume 100 ml", precio: 87000, para: "ella", aroma: "dulce", foto: "la-belle-rosea.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "ysl-black-opium", cat: "perfumes", sec: "disenador", nombre: "YSL Black Opium", detalle: "Perfume 90 ml", precio: 109000, para: "ella", aroma: "dulce", nuevo: true, ocasiones: ["noche","cita","especial","regalo"] },
     { id: "le-male-elixir", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Le Male Elixir", detalle: "Perfume 100 ml", precio: 71000, para: "el", aroma: "dulce", foto: "le-male-elixir.webp", destacado: 4, ocasiones: ["noche","cita","invierno","especial","regalo"] },
     { id: "le-male-parfum", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Le Male Le Parfum", detalle: "Perfume 100 ml", precio: 73500, para: "el", aroma: "intenso", foto: "le-male-parfum.webp", ocasiones: ["noche","cita","invierno","especial","regalo"] },
     { id: "la-vie", cat: "perfumes", sec: "disenador", nombre: "La Vie Est Belle", detalle: "Perfume 100 ml", precio: 45000, para: "ella", aroma: "dulce", foto: "la-vie.webp", destacado: 10, ocasiones: ["dia","noche","cita","invierno","especial","regalo"] },
@@ -191,11 +202,11 @@ window.CATALOGO = {
     { id: "ysl", cat: "perfumes", sec: "disenador", nombre: "YSL Y Eau de Parfum Intense", detalle: "Perfume 100 ml", precio: 76000, para: "el", aroma: "fresco", foto: "ysl.webp", ocasiones: ["dia","oficina","noche","especial","regalo"] },
     { id: "n-ysl-y-edp", cat: "perfumes", sec: "disenador", nombre: "YSL Y EDP", detalle: "Perfume 100 ml", precio: 69500, para: "el", aroma: "fresco", foto: "n-ysl-y-edp.jpeg", nuevo: true, ocasiones: ["dia","oficina","noche","regalo"] },
     { id: "n-ysl-y-parfum", cat: "perfumes", sec: "disenador", nombre: "YSL Y Parfum", detalle: "Perfume 100 ml", precio: 69500, para: "el", aroma: "amaderado", foto: "n-ysl-y-parfum.jpeg", nuevo: true, ocasiones: ["noche","cita","invierno","especial","regalo"] },
-    { id: "jpg-scandal-elixir", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Scandal Pour Homme Elixir", detalle: "Perfume 100 ml", precio: 83000, para: "el", nuevo: true, foto: "jpg-scandal-elixir.webp", ilustrativa: true, aroma: "intenso", ocasiones: ["noche", "cita", "invierno", "especial", "regalo"] },
+    { id: "jpg-scandal-elixir", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Scandal Pour Homme Elixir", detalle: "Perfume 100 ml", precio: 83000, para: "el", nuevo: true, foto: "jpg-scandal-elixir-p.webp", aroma: "intenso", ocasiones: ["noche", "cita", "invierno", "especial", "regalo"] },
     { id: "jpg-scandal-le-parfum", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Scandal Pour Homme Le Parfum", detalle: "Perfume 100 ml", precio: 83000, para: "el", nuevo: true, foto: "stock-jpg-scandal-le-parfum.webp", aroma: "amaderado", ocasiones: ["noche", "cita", "invierno", "especial", "regalo"] },
-    { id: "le-male", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Male", detalle: "Perfume 100 ml", precio: 71000, para: "el", nuevo: true, foto: "le-male.webp", ilustrativa: true, aroma: "dulce", ocasiones: ["dia", "noche", "cita", "invierno", "regalo"] },
-    { id: "le-beau-paradise-garden", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Beau Paradise Garden", detalle: "Perfume 100 ml", precio: 81500, para: "el", nuevo: true, foto: "le-beau-paradise-garden.webp", ilustrativa: true, aroma: "fresco", ocasiones: ["dia", "oficina", "verano", "regalo"] },
-    { id: "212-men-nyc-plateado", cat: "perfumes", sec: "disenador", nombre: "212 Men NYC plateado", detalle: "Perfume 100 ml", precio: 68000, para: "el", nuevo: true, foto: "212-men-nyc-plateado.webp", ilustrativa: true, aroma: "fresco", ocasiones: ["dia", "oficina", "verano", "regalo"] },
+    { id: "le-male", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Male", detalle: "Perfume 100 ml", precio: 71000, para: "el", nuevo: true, foto: "le-male-p.webp", aroma: "dulce", ocasiones: ["dia", "noche", "cita", "invierno", "regalo"] },
+    { id: "le-beau-paradise-garden", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Beau Paradise Garden", detalle: "Perfume 100 ml", precio: 81500, para: "el", nuevo: true, foto: "le-beau-paradise-garden-p.webp", aroma: "fresco", ocasiones: ["dia", "oficina", "verano", "regalo"] },
+    { id: "212-men-nyc-plateado", cat: "perfumes", sec: "disenador", nombre: "212 Men NYC plateado", detalle: "Perfume 100 ml", precio: 68000, para: "el", nuevo: true, foto: "212-men-nyc-plateado-p.webp", aroma: "fresco", ocasiones: ["dia", "oficina", "verano", "regalo"] },
 
     // ── perfumes/nicho
     { id: "n-creed-aventus", cat: "perfumes", sec: "nicho", nombre: "Creed Aventus", detalle: "Perfume 100 ml", precio: 80000, para: "el", aroma: "frutal", foto: "n-creed-aventus.jpeg", destacado: 8, nuevo: true, ocasiones: ["dia","oficina","noche","cita","especial","regalo"] },
@@ -203,6 +214,23 @@ window.CATALOGO = {
     { id: "n-creed-viking", cat: "perfumes", sec: "nicho", nombre: "Creed Viking", detalle: "Perfume 100 ml", precio: 86000, para: "el", aroma: "intenso", foto: "n-creed-viking.jpeg", nuevo: true, ocasiones: ["dia","noche","cita","invierno","especial","regalo"] },
     { id: "erba-pura", cat: "perfumes", sec: "nicho", nombre: "Erba Pura", detalle: "Perfume 100 ml", precio: 86000, para: "unisex", aroma: "fresco", foto: "erba-pura.webp", destacado: 7, ocasiones: ["dia","oficina","noche","especial","regalo"] },
     { id: "erba-pura-mini", cat: "perfumes", sec: "nicho", nombre: "Erba Pura mini 30 ml", detalle: "Perfume 30 ml", precio: 20000, para: "unisex", foto: "erba-pura-mini.webp", aroma: "fresco", ocasiones: ["dia","oficina","noche","especial","regalo"] },
+    {id: "mini-mayar", cat: "perfumes", sec: "arabes", nombre: "Mayar 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "ella", aroma: "floral", foto: "minis-estante.webp", nuevo: true, ocasiones: ["dia","oficina","cita"]},
+    {id: "mini-valentino-donna-intense", cat: "perfumes", sec: "disenador", nombre: "Valentino Donna Born in Roma Intense 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "ella", aroma: "floral", foto: "minis-estante.webp", nuevo: true, ocasiones: ["noche","cita","invierno","regalo"]},
+    {id: "mini-la-vie", cat: "perfumes", sec: "disenador", nombre: "La Vie Est Belle 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "ella", aroma: "dulce", foto: "minis-estante.webp", nuevo: true, ocasiones: ["dia","noche","cita","invierno","especial","regalo"]},
+    {id: "mini-yara-tous", cat: "perfumes", sec: "arabes", nombre: "Yara Tous 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "ella", aroma: "frutal", foto: "minis-estante.webp", nuevo: true, ocasiones: ["dia","cita","verano"]},
+    {id: "mini-valentino-donna", cat: "perfumes", sec: "disenador", nombre: "Valentino Donna Born in Roma 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "ella", aroma: "dulce", foto: "minis-estante.webp", nuevo: true, ocasiones: ["dia","noche","cita","regalo"]},
+    {id: "mini-yara-rosa", cat: "perfumes", sec: "arabes", nombre: "Yara Rosa 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "ella", aroma: "floral", foto: "minis-estante.webp", nuevo: true, ocasiones: ["dia","oficina","noche","cita","verano"]},
+    {id: "mini-yara-candy", cat: "perfumes", sec: "arabes", nombre: "Yara Candy 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "ella", aroma: "dulce", foto: "minis-estante.webp", nuevo: true, ocasiones: ["dia","cita","verano"]},
+    {id: "mini-asad-bourbon", cat: "perfumes", sec: "arabes", nombre: "Asad Bourbon 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "el", aroma: "dulce", foto: "mini-asad-bourbon.webp", nuevo: true, ocasiones: ["noche","cita","invierno","especial"]},
+    {id: "mini-azzaro-wanted", cat: "perfumes", sec: "disenador", nombre: "Azzaro Wanted 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "el", aroma: "fresco", foto: "mini-azzaro-wanted.webp", nuevo: true, ocasiones: ["dia","oficina","noche","regalo"]},
+    {id: "mini-hawas-fire", cat: "perfumes", sec: "arabes", nombre: "Hawas Fire 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "el", aroma: "fresco", foto: "mini-hawas-fire.webp", nuevo: true, ocasiones: ["dia","oficina"]},
+    {id: "mini-le-beau-le-parfum", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Beau Le Parfum 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "el", aroma: "dulce", foto: "mini-le-beau-le-parfum.webp", nuevo: true, ocasiones: ["noche","cita","especial","regalo"]},
+    {id: "mini-khamrah-qahwa", cat: "perfumes", sec: "arabes", nombre: "Khamrah Qahwa 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "unisex", aroma: "dulce", foto: "minis-estante.webp", nuevo: true, ocasiones: ["noche","cita","invierno","especial"]},
+    {id: "mini-mandarin", cat: "perfumes", sec: "arabes", nombre: "Odyssey Mandarin Sky 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "el", aroma: "dulce", foto: "mini-mandarin.webp", nuevo: true, ocasiones: ["dia","cita"]},
+    {id: "mini-le-beau", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Beau 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "el", aroma: "fresco", foto: "mini-le-beau.webp", nuevo: true, ocasiones: ["dia","oficina","verano","regalo"]},
+    {id: "mini-9pm-rebel", cat: "perfumes", sec: "arabes", nombre: "9PM Rebel 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "el", aroma: "frutal", foto: "mini-9pm-rebel.webp", nuevo: true, ocasiones: ["noche","cita","regalo"]},
+    {id: "mini-invictus-gris", cat: "perfumes", sec: "disenador", nombre: "Invictus Gris 30 ml", detalle: "Perfume 30 ml", precio: 13000, para: "el", aroma: "fresco", foto: "mini-invictus-gris.webp", nuevo: true, ocasiones: ["dia","oficina","regalo"]},
+    { id: "ysl-myslf", cat: "perfumes", sec: "disenador", nombre: "YSL MYSLF", detalle: "Perfume 100 ml", precio: 77000, para: "el", aroma: "amaderado", foto: "ysl-myslf.webp", nuevo: true, ocasiones: ["dia","oficina","noche","regalo"] },
     { id: "n-louis-vuitton-california-dream", cat: "perfumes", sec: "nicho", nombre: "Louis Vuitton California Dream", detalle: "Perfume 100 ml", precio: 86000, para: "unisex", aroma: "fresco", foto: "n-louis-vuitton-california-dream.jpeg", nuevo: true, ocasiones: ["dia","oficina","verano","especial","regalo"] },
     { id: "n-louis-vuitton-imagination", cat: "perfumes", sec: "nicho", nombre: "Louis Vuitton Imagination", detalle: "Perfume 100 ml", precio: 86000, para: "unisex", aroma: "fresco", foto: "n-louis-vuitton-imagination.jpeg", nuevo: true, ocasiones: ["dia","oficina","noche","especial","regalo"] },
     { id: "n-louis-vuitton-nomade", cat: "perfumes", sec: "nicho", nombre: "Louis Vuitton Ombre Nomade", detalle: "Perfume 100 ml", precio: 86000, para: "unisex", aroma: "intenso", foto: "n-louis-vuitton-nomade.jpeg", nuevo: true, ocasiones: ["noche","cita","invierno","especial","regalo"] },
@@ -211,7 +239,7 @@ window.CATALOGO = {
     { id: "n-tom-ford-oud-wood", cat: "perfumes", sec: "nicho", nombre: "Tom Ford Oud Wood", detalle: "Perfume 100 ml", precio: 74500, para: "unisex", aroma: "amaderado", foto: "n-tom-ford-oud-wood.jpeg", nuevo: true, ocasiones: ["noche","cita","invierno","especial","regalo"] },
     { id: "xerjoff", cat: "perfumes", sec: "nicho", nombre: "Xerjoff Coro", detalle: "Perfume 100 ml", precio: 82000, para: "unisex", aroma: "frutal", foto: "xerjoff.webp", ocasiones: ["dia","oficina","noche","cita","verano","especial","regalo"] },
     { id: "xerjoff-erba-gold", cat: "perfumes", sec: "nicho", nombre: "Xerjoff Erba Gold", detalle: "Perfume 100 ml", precio: 110000, para: "unisex", foto: "xerjoff-erba-gold.webp", ilustrativa: true, aroma: "frutal", ocasiones: ["dia", "oficina", "verano", "especial", "regalo"] },
-    { id: "xerjoff-naxos", cat: "perfumes", sec: "nicho", nombre: "Xerjoff Naxos", detalle: "Perfume 100 ml", precio: 92000, para: "unisex", foto: "xerjoff-naxos.webp", ilustrativa: true, aroma: "dulce", ocasiones: ["noche", "cita", "invierno", "especial", "regalo"] },
+    { id: "xerjoff-naxos", cat: "perfumes", sec: "nicho", nombre: "Xerjoff Naxos", detalle: "Perfume 100 ml", precio: 92000, para: "unisex", foto: "xerjoff-naxos-p.webp", aroma: "dulce", ocasiones: ["noche", "cita", "invierno", "especial", "regalo"] },
 
     // ── decants/
     { id: "decant-9am-dive", cat: "decants", nombre: "Decant 9AM Dive", detalle: "Decant 35 ml", precio: 10000, foto: "decant-9am-dive.webp", ocasiones: ["dia","oficina","verano"] },
@@ -269,9 +297,21 @@ window.CATALOGO = {
     { id: "vs-temptation", cat: "victoria", nombre: "Temptation", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "frutal", foto: "vs-temptation.webp", ocasiones: ["dia","cita","verano","regalo"] },
     { id: "vs-velvet-petals", cat: "victoria", nombre: "Velvet Petals", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "floral", foto: "vs-velvet-petals.webp", ocasiones: ["dia","cita","verano","regalo"] },
     { id: "vs-velvet-petals-decadent", cat: "victoria", nombre: "Velvet Petals Decadent", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "frutal", foto: "vs-velvet-petals-decadent.webp", ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-amber-romance", cat: "victoria", nombre: "Amber Romance", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "dulce", foto: "vs-amber-romance.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-midnight-bloom", cat: "victoria", nombre: "Midnight Bloom", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "floral", foto: "vs-midnight-bloom.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-love-spell", cat: "victoria", nombre: "Love Spell", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "frutal", foto: "vs-love-spell.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-aqua-kiss", cat: "victoria", nombre: "Aqua Kiss", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "fresco", foto: "vs-aqua-kiss.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-cake-confetti", cat: "victoria", nombre: "Cake Confetti", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "dulce", foto: "vs-cake-confetti.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-fruit-crush", cat: "victoria", nombre: "Fruit Crush", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "frutal", foto: "vs-fruit-crush.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-pure-seduction-sunkissed", cat: "victoria", nombre: "Pure Seduction Sunkissed", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "frutal", foto: "vs-pure-seduction-sunkissed.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-coconut-passion-sunkissed", cat: "victoria", nombre: "Coconut Passion Sunkissed", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "dulce", foto: "vs-coconut-passion-sunkissed.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-sugar-high-shimmer", cat: "victoria", nombre: "Sugar High Shimmer", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "dulce", foto: "vs-sugar-high-shimmer.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-pure-seduction-shimmer", cat: "victoria", nombre: "Pure Seduction Shimmer", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "frutal", foto: "vs-pure-seduction-shimmer.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-cake-confetti-shimmer", cat: "victoria", nombre: "Cake Confetti Shimmer", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "dulce", foto: "vs-cake-confetti-shimmer.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
+    { id: "vs-pure-seduction-decadent", cat: "victoria", nombre: "Pure Seduction Decadent", detalle: "Body splash 250 ml", precio: 30000, para: "ella", aroma: "frutal", foto: "vs-pure-seduction-decadent.webp", nuevo: true, ocasiones: ["dia","cita","verano","regalo"] },
 
     // ── audio/auriculares
-    { id: "auric-e7s", cat: "audio", sec: "auriculares", nombre: "Auriculares inalámbricos E7S", detalle: "Bluetooth · estuche con visor", precio: 12500, foto: "auric-e7s.webp", ilustrativa: true },
+    { id: "auric-e7s", cat: "audio", sec: "auriculares", nombre: "Auriculares inalámbricos E7S", detalle: "Bluetooth · estuche con visor", precio: 12500, foto: "auric-e7s-p.webp" },
     { id: "aur-cable", cat: "audio", sec: "auriculares", nombre: "EarPods con cable", detalle: "Elegí la ficha", precio: 23000, opciones: "cable", foto: "aur-cable.webp", texto: "Auriculares con cable y micrófono, para escuchar música y hablar por teléfono. Sin batería: enchufás y listo. Elegí la ficha: Tipo C o Lightning." },
     { id: "jbl-wave300", cat: "audio", sec: "auriculares", nombre: "JBL Wave 300", detalle: "Auriculares inalámbricos", precio: 32000, foto: "jbl-wave300.webp" },
     { id: "airpods-pro2", cat: "audio", sec: "auriculares", nombre: "AirPods Pro 2", detalle: "Auriculares inalámbricos", precio: 36500, foto: "airpods-pro2.webp", texto: "Auriculares inalámbricos in-ear con estuche de carga. Traen cable USB-C mallado y almohadillas de repuesto en tres tamaños. Se conectan al toque con el iPhone. Vienen sellados en caja.", ocasiones: ["regalo"] },
@@ -285,7 +325,9 @@ window.CATALOGO = {
     { id: "jbl-go4", cat: "audio", sec: "parlantes", nombre: "JBL Go 4", detalle: "Parlante portátil", precio: 38000, foto: "jbl-go4.webp", texto: "Parlante chico con luces RGB y cordón para llevarlo a todos lados. Ideal para la mochila, la pileta o el escritorio. Bluetooth y carga por USB-C.", ocasiones: ["regalo"] },
     { id: "jbl-charge5", cat: "audio", sec: "parlantes", nombre: "JBL Charge 5", detalle: "Parlante portátil", precio: 45500, foto: "jbl-charge5.webp", texto: "El más potente de los portátiles: sonido fuerte y lleno, para fiestas o el patio. Bluetooth, entrada AUX, USB y microSD, y carga por USB-C. Colores: azul, negro y rojo.", ocasiones: ["regalo"] },
     { id: "jbl-flip5", cat: "audio", sec: "parlantes", nombre: "JBL Flip 5", detalle: "Parlante portátil", precio: 50000, foto: "jbl-flip5.webp", texto: "Parlante portátil con buen volumen y graves, de tamaño justo para juntadas. Bluetooth, entrada AUX, USB y microSD, y carga por USB-C. Trae cordón y cables. Colores: azul, camuflado, rojo y negro.", ocasiones: ["regalo"] },
-    { id: "noga-bt675", cat: "audio", sec: "parlantes", nombre: "Parlante Noga NG-BT675 25W", detalle: "Parlante portátil con luces", precio: 267000, texto: "Parlante Bluetooth de 25W con luces RGB en los parlantes y manija para llevarlo. Ideal para juntadas y el patio.", foto: "noga-bt675.webp", ilustrativa: true },
+    { id: "jbl-flip7", cat: "audio", sec: "parlantes", nombre: "JBL Flip 7", detalle: "Parlante portátil", precio: 51000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "jbl-go5", cat: "audio", sec: "parlantes", nombre: "JBL Go 5", detalle: "Parlante portátil", precio: 43000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "noga-bt675", cat: "audio", sec: "parlantes", nombre: "Parlante Noga NG-BT675 25W", detalle: "Parlante portátil con luces", precio: 267000, texto: "Parlante Bluetooth de 25W con luces RGB en los parlantes y manija para llevarlo. Ideal para juntadas y el patio.", foto: "noga-bt675-p.webp" },
 
     // ── audio/microfonos
     { id: "mic-f11", cat: "audio", sec: "microfonos", nombre: "Micrófono corbatero F11", detalle: "Micrófono inalámbrico", precio: 23000, foto: "mic-f11.webp" },
@@ -300,23 +342,23 @@ window.CATALOGO = {
     { id: "funda-magsafe-17", cat: "iphone", sec: "fundas", nombre: "Funda MagSafe transparente línea 17", detalle: "iPhone 17, 17 Pro y Pro Max", precio: 8000, opciones: "iphone17", foto: "funda-magsafe-17.webp" },
 
     // ── iphone/proteccion
-    { id: "protector-camara", cat: "iphone", sec: "proteccion", nombre: "Protector de cámara", detalle: "Para iPhone", precio: 5000, opciones: "iphone", foto: "protector-camara.webp", ilustrativa: true },
+    { id: "protector-camara", cat: "iphone", sec: "proteccion", nombre: "Protector de cámara", detalle: "Para iPhone", precio: 5000, opciones: "iphone", foto: "protector-camara-p.webp" },
     { id: "templado", cat: "iphone", sec: "proteccion", nombre: "Vidrio templado 9D", detalle: "Para iPhone", precio: 5000, opciones: "iphone", foto: "templado.webp" },
-    { id: "templado-auto", cat: "iphone", sec: "proteccion", nombre: "Vidrio templado autocolocante", detalle: "Para iPhone", precio: 9500, opciones: "iphone", foto: "templado-auto.webp", ilustrativa: true },
+    { id: "templado-auto", cat: "iphone", sec: "proteccion", nombre: "Vidrio templado autocolocante", detalle: "Para iPhone", precio: 9500, opciones: "iphone", foto: "templado-auto-p.webp" },
 
     // ── iphone/carga
-    { id: "cable-lightning", cat: "iphone", sec: "carga", nombre: "Cable C a Lightning", detalle: "Carga y datos", precio: 6500, foto: "cable-lightning.webp", ilustrativa: true },
-    { id: "cable-cc", cat: "iphone", sec: "carga", nombre: "Cable C a C mallado", detalle: "Carga y datos", precio: 6500, foto: "cable-cc.webp", ilustrativa: true },
+    { id: "cable-lightning", cat: "iphone", sec: "carga", nombre: "Cable C a Lightning", detalle: "Carga y datos", precio: 6500, foto: "cable-lightning-p.webp" },
+    { id: "cable-cc", cat: "iphone", sec: "carga", nombre: "Cable C a C mallado", detalle: "Carga y datos", precio: 6500, foto: "cable-cc-p.webp" },
     { id: "cargador-magsafe", cat: "iphone", sec: "carga", nombre: "Cargador MagSafe", detalle: "Disco magnético con cable USB-C", precio: 19000, foto: "cargador-magsafe.webp" },
     { id: "cargador-samsung45", cat: "iphone", sec: "carga", nombre: "Cargador Samsung 45W", detalle: "Carga rápida con cable C a C · iPhone 15 en adelante y Android", precio: 19000, foto: "cargador-samsung45.webp" },
     { id: "combo-cargador", cat: "iphone", sec: "carga", nombre: "Combo cargador", detalle: "Cargador 25W y cable C a Lightning · iPhone 11 al 14", precio: 19000, foto: "combo-cargador.webp" },
-    { id: "combo-cargador-c", cat: "iphone", sec: "carga", nombre: "Combo cargador C a C mallado", detalle: "Cargador 25W y cable C a C · iPhone 15 en adelante", precio: 19000, foto: "combo-cargador-c.webp", ilustrativa: true },
-    { id: "cargador-portatil", cat: "iphone", sec: "carga", nombre: "Cargador portátil", detalle: "Batería externa", precio: 32500, foto: "cargador-portatil.webp", ilustrativa: true },
+    { id: "combo-cargador-c", cat: "iphone", sec: "carga", nombre: "Combo cargador C a C mallado", detalle: "Cargador 25W y cable C a C · iPhone 15 en adelante", precio: 19000, foto: "combo-cargador-c-p.webp" },
+    { id: "cargador-portatil", cat: "iphone", sec: "carga", nombre: "Cargador portátil", detalle: "Batería externa", precio: 32500, foto: "cargador-portatil-p.webp" },
     { id: "battery-pack", cat: "iphone", sec: "carga", nombre: "Battery pack MagSafe 20.000 mAh", detalle: "Batería magnética", precio: 33500, foto: "battery-pack.webp", ocasiones: ["regalo"] },
-    { id: "cargador-motorola-68w", cat: "iphone", sec: "carga", nombre: "Cargador Motorola 68W", detalle: "Carga rápida USB-C · Motorola y Android", precio: 20500, nuevo: true, foto: "cargador-motorola-68w.webp", ilustrativa: true },
+    { id: "cargador-motorola-68w", cat: "iphone", sec: "carga", nombre: "Cargador Motorola 68W", detalle: "Carga rápida USB-C · Motorola y Android", precio: 20500, nuevo: true, foto: "cargador-motorola-68w-p.webp" },
 
     // ── iphone/extras
-    { id: "pegatina", cat: "iphone", sec: "extras", nombre: "Pegatina para celular", detalle: "Diseños a elección", precio: 3000, foto: "pegatina.webp", ilustrativa: true },
+    { id: "pegatina", cat: "iphone", sec: "extras", nombre: "Pegatina para celular", detalle: "Diseños a elección", precio: 3000, foto: "pegatina-p.webp" },
     { id: "bases", cat: "iphone", sec: "extras", nombre: "Bases", detalle: "Soporte", precio: 10500, foto: "bases.webp", ilustrativa: true },
 
     // ── mate/
@@ -329,18 +371,29 @@ window.CATALOGO = {
     // ── otros/joysticks
     { id: "joystick-ps3", cat: "otros", sec: "joysticks", nombre: "Joystick PS3 inalámbrico", detalle: "Elegí el color", precio: 29500, opciones: "colps3", texto: "Joystick inalámbrico para PS3 con vibración y batería recargable. Se carga con cable USB. Colores: negro, azul, rojo y blanco.", foto: "joystick-ps3.webp", credito: {"autor": "William Hook", "titulo": "DualShock 3 (2)", "fuente": "https://www.flickr.com/photos/83542829@N00/2505466922", "licencia": "CC BY-SA 2.0", "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.es"} },
     { id: "joystick-ps4", cat: "otros", sec: "joysticks", nombre: "Joystick PS4 inalámbrico", detalle: "Elegí el color", precio: 49000, opciones: "colps4", foto: "joystick-ps4.webp", ilustrativa: true, ocasiones: ["regalo"] },
-    { id: "joystick-ps5", cat: "otros", sec: "joysticks", nombre: "Joystick PS5 DualSense", detalle: "Original Sony · Negro", precio: 181000, texto: "Joystick inalámbrico original de Sony para PS5, sellado en caja. Vibración háptica, gatillos adaptativos y micrófono incorporado. También se puede usar en la PC.", foto: "joystick-ps5.webp", ilustrativa: true, ocasiones: ["regalo"] },
+    { id: "joystick-ps5", cat: "otros", sec: "joysticks", nombre: "Joystick PS5 DualSense", detalle: "Original Sony · Negro", precio: 181000, texto: "Joystick inalámbrico original de Sony para PS5, sellado en caja. Vibración háptica, gatillos adaptativos y micrófono incorporado. También se puede usar en la PC.", foto: "joystick-ps5-p.webp", ocasiones: ["regalo"] },
 
     // ── otros/luces
-    { id: "tira-led-rgb", cat: "otros", sec: "luces", nombre: "Tira LED RGB 5050 5 m", detalle: "Con control remoto", precio: 23500, foto: "tira-led-rgb.webp", ilustrativa: true },
-    { id: "aro-luz", cat: "otros", sec: "luces", nombre: "Aro de luz", detalle: "Para fotos y videos", precio: 34500, foto: "aro-luz.webp", ilustrativa: true },
-    { id: "tira-led-neon", cat: "otros", sec: "luces", nombre: "Tira LED neón 5 m", detalle: "Manguera antiagua, control por app", precio: 38500, foto: "tira-led-neon.webp", ilustrativa: true },
-    { id: "aro-luz-38", cat: "otros", sec: "luces", nombre: "Aro de luz 38\"", detalle: "Para fotos y videos", precio: 42500, foto: "aro-luz-38.webp", ilustrativa: true },
+    { id: "tira-led-rgb", cat: "otros", sec: "luces", nombre: "Tira LED RGB 5050 5 m", detalle: "Con control remoto", precio: 23500, foto: "tira-led-rgb-p.webp" },
+    { id: "aro-luz", cat: "otros", sec: "luces", nombre: "Aro de luz", detalle: "Para fotos y videos", precio: 34500, foto: "aro-luz-p.webp" },
+    { id: "tira-led-neon", cat: "otros", sec: "luces", nombre: "Tira LED neón 5 m", detalle: "Manguera antiagua, control por app", precio: 38500, foto: "tira-led-neon-p.webp" },
+    { id: "aro-luz-38", cat: "otros", sec: "luces", nombre: "Aro de luz 38\"", detalle: "Para fotos y videos", precio: 42500, foto: "aro-luz-38-p.webp" },
 
     // ── otros/tecno
     { id: "afeitadora", cat: "otros", sec: "tecno", nombre: "Afeitadora Daling", detalle: "Afeitadora eléctrica", precio: 34500, foto: "afeitadora.webp", ilustrativa: true },
     { id: "sandisk-128", cat: "otros", sec: "tecno", nombre: "Memoria SanDisk 128 GB", detalle: "Tarjeta de memoria", precio: 43000, foto: "sandisk-128.webp", ilustrativa: true },
-    { id: "apple-watch-s2", cat: "otros", sec: "tecno", nombre: "Apple Watch Serie 2", detalle: "Reloj inteligente", precio: 58500, foto: "apple-watch-s2.webp", ocasiones: ["regalo"] },
+    { id: "bateria-solar", cat: "otros", sec: "tecno", nombre: "Batería solar", detalle: "Cargador portátil con panel solar", precio: 41000, nuevo: true },
+    { id: "apple-watch-s2", cat: "joyeria", sec: "relojes", nombre: "Apple Watch Serie 2", detalle: "Reloj inteligente", precio: 58500, foto: "apple-watch-s2.webp", ocasiones: ["regalo"] },
+    { id: "reloj-casio-black", cat: "joyeria", sec: "relojes", nombre: "Reloj Casio full black redondo", detalle: "Reloj", precio: 52500, foto: "reloj-casio-black.webp", nuevo: true, ocasiones: ["regalo"] },
+    { id: "reloj-casio-gold", cat: "joyeria", sec: "relojes", nombre: "Reloj Casio Gold", detalle: "Reloj", precio: 52500, foto: "reloj-casio-gold.webp", nuevo: true, ocasiones: ["regalo"] },
+    { id: "reloj-casio-platinum", cat: "joyeria", sec: "relojes", nombre: "Reloj Casio platinum clásico", detalle: "Reloj", precio: 52500, foto: "reloj-casio-platinum.webp", nuevo: true, ocasiones: ["regalo"] },
+    { id: "reloj-he-2606", cat: "joyeria", sec: "relojes", nombre: "Reloj HE 2606/2538", detalle: "Reloj", precio: 27500, nuevo: true, ocasiones: ["regalo"] },
+    { id: "reloj-he-2603", cat: "joyeria", sec: "relojes", nombre: "Reloj hombre HE 2603 plateado", detalle: "Reloj", precio: 27500, foto: "reloj-he-2603.webp", nuevo: true, ocasiones: ["regalo"] },
+    { id: "cadena-grumet", cat: "joyeria", sec: "cadenas", nombre: "Cadena grumet fina dorada", detalle: "Cadena", precio: 15500, foto: "cadena-grumet.webp", nuevo: true, ocasiones: ["regalo"] },
+    { id: "cadena-tourbillon", cat: "joyeria", sec: "cadenas", nombre: "Cadena tourbillon fina dorada", detalle: "Acero quirúrgico · 2,5 mm · 50 cm", precio: 15500, foto: "cadena-tourbillon.webp", nuevo: true, ocasiones: ["regalo"] },
+    { id: "pulsera-tourbillon", cat: "joyeria", sec: "cadenas", nombre: "Pulsera tourbillon gruesa dorada", detalle: "Pulsera", precio: 19500, foto: "pulsera-tourbillon.webp", nuevo: true, ocasiones: ["regalo"] },
+    { id: "pulsera-van-cleef", cat: "joyeria", sec: "cadenas", nombre: "Pulsera trébol dorada", detalle: "Pulsera · negra, blanca o combinada", precio: 19500, foto: "pulsera-van-cleef.webp", nuevo: true, ocasiones: ["regalo"] },
+    { id: "caja-cadena-dije", cat: "joyeria", sec: "cadenas", nombre: "Caja cadena + dije", detalle: "Sirve también para pulsera", precio: 7500, foto: "caja-cadena-dije.webp", nuevo: true, ocasiones: ["regalo"] },
 
     // ── combos (precio cerrado: no suman para el descuento por cantidad ni se les descuenta)
     { id: "combo-perfumes", cat: "combos", sec: "combos", nombre: "Combo Valentino + Erba Pura", detalle: "Valentino Born in Roma Uomo y Xerjoff Erba Pura, 100 ml cada uno", precio: 154000, sinDescuento: true, separado: 176000, foto: "combo-perfumes.webp", ocasiones: ["especial","regalo"] },
@@ -520,6 +573,20 @@ window.CATALOGO = {
     "decant-night-out-9pm": {"familia": "Frutal ámbar con coñac y toffee: intenso y adictivo", "ideal": "Otoño e invierno, de noche", "salida": ["Pitaya", "Bergamota", "Coñac", "Lavanda", "Manzana"], "corazon": ["Cardamomo", "Gamuza", "Toffee", "Cedro"], "fondo": ["Haba tonka", "Akigalawood", "Ambrofix", "Pachulí"]},
     "decant-9pm-black": {"familia": "Ámbar vainilla especiado: dulce y versátil", "ideal": "Todo el año, de día o de noche", "salida": ["Manzana", "Canela", "Lavanda", "Bergamota"], "corazon": ["Azahar", "Lirio de los valles"], "fondo": ["Vainilla", "Haba tonka", "Ámbar", "Pachulí"]},
     "decant-hawas-verde": {"familia": "Cítrico aromático: lima y manzana verde", "ideal": "Primavera y verano, de día", "salida": ["Lima", "Manzana verde"], "corazon": ["Romero", "Salvia", "Hierbas aromáticas"], "fondo": ["Pachulí", "Ámbar", "Almizcle"]},
-    "erba-pura-mini": {"familia":"Cítrico frutal con almizcle blanco","ideal":"De día o de noche","salida":["Naranja siciliana","Bergamota calabresa","Limón siciliano"],"corazon":["Frutas"],"fondo":["Almizcle blanco","Vainilla de Madagascar","Ámbar"]}
+    "erba-pura-mini": {"familia":"Cítrico frutal con almizcle blanco","ideal":"De día o de noche","salida":["Naranja siciliana","Bergamota calabresa","Limón siciliano"],"corazon":["Frutas"],"fondo":["Almizcle blanco","Vainilla de Madagascar","Ámbar"]},
+    "mini-mayar": {"familia":"Floral empolvado cítrico, suave y limpio","ideal":"Todo el año, de día","notas":["Cítricos","Flores","Especias","Notas empolvadas","Maderas","Almizcle"]},
+    "mini-valentino-donna-intense": {"familia":"Floral dulce cremoso: jazmín, grosella negra y vainilla bourbon","ideal":"Otoño e invierno, de noche","salida":["Bergamota","Grosella negra"],"corazon":["Jazmín"],"fondo":["Vainilla bourbon","Benjuí"]},
+    "mini-la-vie": {"familia":"Gourmand floral: praliné e iris","ideal":"Otoño e invierno","salida":["Grosella negra","Pera"],"corazon":["Iris","Jazmín","Azahar"],"fondo":["Praliné","Vainilla","Pachulí","Haba tonka"]},
+    "mini-yara-rosa": {"familia":"Floral frutal gourmand: cremoso, dulce y suave","ideal":"Primavera, de día o de noche","salida":["Orquídea","Heliotropo","Mandarina"],"corazon":["Acorde gourmand","Frutas tropicales"],"fondo":["Vainilla","Almizcle","Sándalo"]},
+    "mini-yara-candy": {"familia":"Frutal dulce gourmand: frutilla efervescente y vainilla","ideal":"De día, primavera y verano","salida":["Grosella negra","Mandarina verde"],"corazon":["Frutilla efervescente","Gardenia"],"fondo":["Vainilla","Almizcle","Ámbar","Sándalo"]},
+    "mini-asad-bourbon": {"familia":"Gourmand especiado: cacao y vainilla bourbon","ideal":"Otoño e invierno, de noche","salida":["Lavanda","Ciruela mirabel","Pimienta rosa"],"corazon":["Cacao","Nuez moscada","Davana"],"fondo":["Vainilla bourbon","Ámbar","Vetiver"]},
+    "mini-azzaro-wanted": {"familia":"Aromático fresco especiado: limón, jengibre y cardamomo","ideal":"Todo el año, de día o de noche","salida":["Limón","Jengibre","Lavanda","Menta"],"corazon":["Manzana","Cardamomo","Enebro","Geranio"],"fondo":["Haba tonka","Amberwood","Vetiver"]},
+    "mini-hawas-fire": {"familia":"Marino ambarado, fresco y mineral","ideal":"Todo el año","salida":["Salvia esclarea"],"corazon":["Notas marinas","Jazmín egipcio"],"fondo":["Ámbar","Notas minerales","Ámbar gris (reseñas dicen que no coincide)"]},
+    "mini-le-beau-le-parfum": {"familia":"Dulce amaderado tropical: coco, ananá y haba tonka","ideal":"Todo el año, de noche","salida":["Ananá","Iris","Ciprés","Jengibre"],"corazon":["Coco","Notas amaderadas"],"fondo":["Haba tonka","Sándalo","Ámbar","Ámbar gris"]},
+    "mini-khamrah-qahwa": {"familia":"Especiado dulce con café: canela, praliné y vainilla","ideal":"Otoño e invierno, de noche","salida":["Canela","Cardamomo","Jengibre"],"corazon":["Praliné","Frutas confitadas","Flores blancas"],"fondo":["Vainilla","Café","Haba tonka","Benjuí","Almizcle"]},
+    "mini-mandarin": {"familia":"Cítrico gourmand ambarado: mandarina con caramelo","ideal":"Todo el año","salida":["Mandarina","Naranja","Azafrán","Salvia"],"corazon":["Caramelo","Haba tonka","Caléndula"],"fondo":["Ambroxan","Cedro","Vetiver"]},
+    "mini-9pm-rebel": {"familia":"Frutal amaderado con ámbar gris y caramelo","ideal":"De noche","salida":["Piña","Manzana Granny Smith","Mandarina"],"corazon":["Musgo de roble","Cedro","Vainilla"],"fondo":["Madera seca","Ámbar gris","Caramelo","Almizcle"]},
+    "mini-invictus-gris": {"familia":"Fresco aromático amaderado, de la línea Invictus","ideal":"Todo el año, de día","notas":["Cítrico","Fresco","Aromático","Amaderado"]},
+    "ysl-myslf": {"familia":"Floral amaderado: bergamota, azahar y pachulí","ideal":"Todo el año, de día o de noche","salida":["Bergamota de Calabria"],"corazon":["Flor de azahar"],"fondo":["Pachulí","Notas amaderadas"]}
   }
 };
