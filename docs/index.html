@@ -330,6 +330,55 @@ h1, h2, h3 { text-wrap: balance; }
 .p-optl { display: grid; gap: 5px; color: var(--muted); font-size: 10.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
 .p-optl .opt { margin: 0; padding: 11px 30px 11px 12px; font-size: 14.5px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--fg); }
 
+
+/* ===== Diseño app (estilo Vaccarini): azul marino, secciones en grilla, una pantalla por sección ===== */
+:root {
+  --bg: #070B1A; --surface: #111A38; --fg: #F2F5FF; --muted: #95A2C6;
+  --line: rgba(110, 140, 255, 0.16); --line-strong: rgba(110, 140, 255, 0.42);
+  --gold: #7FA2FF; --gold-hi: #B9CCFF; --gold-lo: #3D5BB8;
+  --gold-grad: linear-gradient(180deg, #5E8DFF 0%, #3D69F0 100%);
+  --ivory-grad: linear-gradient(180deg, #FFFFFF 0%, #DCE4FF 100%);
+  --on-gold: #FFFFFF; --soft: rgba(94, 141, 255, 0.13); --tile: #0E1630;
+  --font-display: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+a.wa { background: linear-gradient(180deg, #2BD66E 0%, #1EB85A 100%); color: #fff; letter-spacing: 0.04em; text-transform: none; font-size: 15px; border-radius: 14px; }
+body { background: radial-gradient(120% 60% at 50% 0%, #16224A 0%, var(--bg) 60%) fixed, var(--bg); }
+.intro h1, .cats-head h2, .shelf-head h2, .how h2 { font-weight: 800; letter-spacing: 0.02em; }
+.hero-logo { filter: drop-shadow(0 0 30px rgba(94, 141, 255, 0.35)); }
+.how-pill { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; padding: 9px 16px; border: 1px solid var(--line-strong); border-radius: 999px; background: rgba(94, 141, 255, 0.08); color: var(--gold-hi); font: 600 13px var(--font-body); text-decoration: none; }
+.how-pill svg { width: 16px; height: 16px; }
+.card { border-radius: 18px; background: linear-gradient(180deg, #16214A 0%, #0F1736 100%); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }
+.add, .bar-btn { letter-spacing: 0.04em; text-transform: none; font-size: 14px; border-radius: 14px; box-shadow: 0 6px 18px rgba(61, 105, 240, 0.35); }
+
+/* Tarjetas de sección */
+.cat-grid { gap: 12px; }
+.cat-tile, .cat-tile.big { grid-column: auto; min-height: 0; justify-content: flex-start; gap: 4px; padding: 12px 12px 14px; border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(180deg, #1A2756 0%, #0F1736 100%); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.38); text-align: left; }
+.cat-tile::after { display: none; }
+.cat-tile .col { position: relative; display: block; height: 96px; margin-bottom: 10px; }
+.cat-tile .col img, .cat-tile .col .ph { position: absolute; top: 8px; width: 62px; height: 78px; object-fit: cover; border-radius: 12px; background: #fff; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45); }
+.cat-tile .col > :nth-child(1) { left: 50%; margin-left: -66px; transform: rotate(-9deg); }
+.cat-tile .col > :nth-child(2) { left: 50%; margin-left: -31px; top: 0; width: 66px; height: 86px; z-index: 2; }
+.cat-tile .col > :nth-child(3) { left: 50%; margin-left: 4px; transform: rotate(9deg); }
+.cat-tile .col .ph { display: grid; place-items: center; background: #1F2D60; color: var(--gold-hi); }
+.cat-tile .col .ph svg { width: 34px; height: 34px; }
+.cat-tile b, .cat-tile.big b { font-family: var(--font-body); font-size: 15px; font-weight: 800; line-height: 1.15; letter-spacing: 0.02em; text-shadow: none; }
+.cat-tile .cnt { color: var(--gold); opacity: 1; font-size: 12.5px; font-weight: 700; }
+.cat-tile.cart-tile .col { display: grid; place-items: center; }
+.cat-tile.cart-tile .col svg { width: 64px; height: 64px; color: #FF7AC8; }
+
+/* Una pantalla por sección */
+.sec-bar { display: none; align-items: center; gap: 12px; }
+.back { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 999px; background: rgba(94, 141, 255, 0.08); color: var(--gold-hi); font: 700 13px var(--font-body); }
+.sec-bar h2 { margin: 0; min-width: 0; font: 800 15px/1.2 var(--font-body); letter-spacing: 0.04em; text-transform: uppercase; }
+.chips { display: none; }
+body.home #list, body.home #filters, body.home #list-anchor { display: none; }
+body.home .tools { margin-top: 18px; }
+body:not(.home) .intro, body:not(.home) .cats, body:not(.home) .how { display: none; }
+body:not(.home) .sec-bar { display: flex; }
+body:not(.home) .tools { margin-top: 0; }
+body:not(.home) main { padding-top: 0; }
+.bar { background: linear-gradient(180deg, rgba(7, 11, 26, 0) 0%, rgba(7, 11, 26, 0.92) 40%); border-top: 0; box-shadow: none; }
+
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
 </style>
 
@@ -346,6 +395,7 @@ h1, h2, h3 { text-wrap: balance; }
     <p class="eyebrow">Perfumes · Audio · Accesorios</p>
     <h1 id="intro-h">Armá tu pedido y lo cerramos por WhatsApp</h1>
     <p class="lead" id="lead">Todo ordenado por categoría y sección. Sumá lo que te guste y se abre WhatsApp con el pedido escrito.</p>
+    <a class="how-pill" href="#how-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.2v.1"/></svg>¿Cómo pedir?</a>
     <ul class="trust">
       <li>Envíos a todo el país</li>
       <li>Transferencia, efectivo o Mercado Pago</li>
@@ -366,7 +416,7 @@ h1, h2, h3 { text-wrap: balance; }
   </section>
 
   <section class="cats wrap" aria-labelledby="cats-h">
-    <div class="cats-head"><h2 id="cats-h">Categorías</h2><span id="cats-total"></span></div>
+    <div class="cats-head"><h2 id="cats-h">Secciones</h2><span id="cats-total"></span></div>
     <div class="cat-grid" id="cat-grid"></div>
   </section>
 
@@ -377,6 +427,7 @@ h1, h2, h3 { text-wrap: balance; }
 
   <div class="tools" id="tools">
     <div class="wrap">
+      <div class="sec-bar" id="sec-bar"><button class="back" id="back" type="button">← Secciones</button><h2 id="sec-title"></h2></div>
       <div class="search-row">
         <div class="search-box">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
@@ -614,7 +665,7 @@ h1, h2, h3 { text-wrap: balance; }
       return '<button class="oc-tile" type="button" data-oc="' + o.id + '" aria-pressed="' + (state.ocasion === o.id) + '"><b>' + esc(o.nombre) + "</b><span>" + esc(o.bajada) + "</span><i>" + n + " opciones</i></button>";
     }).join("");
   }
-  function setOcasion(id) { state.ocasion = state.ocasion === id ? "" : id; state.cat = "all"; state.para = ""; state.sec = ""; state.aroma = ""; renderChips(); renderOcas(); renderList(); setHash(); goList(); }
+  function setOcasion(id) { state.ocasion = state.ocasion === id ? "" : id; state.cat = "all"; state.para = ""; state.sec = ""; state.aroma = ""; if (isHome() === false && !state.q) { try { if (!(history.state && history.state.v)) history.pushState({ v: 1 }, "", location.href); } catch (e) {} } renderChips(); renderOcas(); renderList(); }
   function cardHTML(p) {
     var q = qtyOf(p.id);
     var badge = p.destacado ? '<span class="badge top">Recomendado</span>' : p.nuevo ? '<span class="badge">Nuevo</span>' : "";
@@ -662,12 +713,22 @@ h1, h2, h3 { text-wrap: balance; }
   }
   function renderCatGrid() {
     $("cats-total").textContent = P.length + " productos";
-    $("cat-grid").innerHTML = CATS.map(function (c, i) {
-      var n = P.filter(function (p) { return p.cat === c.id; }).length, f = BY[CAT_FOTO[c.id]];
-      return '<button class="cat-tile' + (i < 2 ? " big" : "") + '" type="button" data-go="' + c.id + '">' +
-        (f && f.foto ? '<span class="bg" style="background-image:url(\'fotos/' + f.foto + '\')"></span>' : "") +
-        '<span class="ico">' + icon(c.id) + "</span><b>" + esc(c.nombre) + "</b><span><i>" + n + "</i> · " + esc(c.bajada) + "</span></button>";
-    }).join("");
+    $("cat-grid").innerHTML = CATS.map(function (c) {
+      var n = P.filter(function (p) { return p.cat === c.id; }).length;
+      var first = BY[CAT_FOTO[c.id]], pics = (first && first.foto ? [first] : []).concat(preview(c).filter(function (p) { return p.foto && p !== first; })).slice(0, 3);
+      var col = pics.length ? pics.map(function (p) { return '<img src="fotos/' + esc(p.foto) + '" alt="" loading="lazy" decoding="async">'; }).join("") : '<span class="ph">' + icon(c.id) + '</span>';
+      var ph = '<span class="ph">' + icon(c.id) + "</span>";
+      if (pics.length === 2) col = col.replace("<img", ph + "<img");
+      if (pics.length === 1) col = ph + col + ph;
+      return '<button class="cat-tile" type="button" data-go="' + c.id + '"><span class="col">' + col + "</span><b>" + esc(c.nombre) + '</b><span class="cnt">' + n + " productos →</span></button>";
+    }).join("") + '<button class="cat-tile cart-tile" type="button" id="cart-tile"><span class="col"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M10 16h28l-3 26H13z" fill="rgba(255,122,200,.25)"/><path d="M18 16v-3a6 6 0 0 1 12 0v3"/></svg></span><b>Mi pedido</b><span class="cnt" id="cart-tile-n">Vacío</span></button>';
+  }
+  function isHome() { return state.cat === "all" && !state.q && !state.ocasion; }
+  function applyView() {
+    document.body.classList.toggle("home", isHome());
+    var t = state.cat !== "all" ? CAT[state.cat].nombre : state.ocasion && OCN[state.ocasion] ? OCN[state.ocasion].nombre : "Resultados";
+    $("sec-title").textContent = t;
+    $("q").placeholder = state.cat !== "all" ? "Buscar en esta sección" : "Buscá perfume, marca, aroma u ocasión";
   }
   function fchip(dim, val, label, n) { return '<button class="fchip" type="button" data-f="' + dim + '" data-v="' + val + '" aria-pressed="' + (state[dim] === val) + '">' + esc(label) + (n != null ? "<i>" + n + "</i>" : "") + "</button>"; }
   function renderFilters(list) {
@@ -703,7 +764,14 @@ h1, h2, h3 { text-wrap: balance; }
   function shelfHead(c, n, more) {
     return '<div class="shelf-head"><div><h2>' + esc(c.nombre) + "<i>" + n + "</i></h2><p>" + esc(c.bajada) + "</p></div>" + (more ? '<button class="see-all" type="button" data-cat="' + c.id + '">Ver los ' + n + "</button>" : "") + "</div>";
   }
+  var lastHome = true;
   function renderList() {
+    renderList0(); applyView();
+    var h = isHome();
+    if (lastHome && !h) window.scrollTo(0, 0); else if (!lastHome && h) window.scrollTo(0, homeY);
+    lastHome = h;
+  }
+  function renderList0() {
     var list = visible();
     renderFilters(list);
     var box = $("list");
@@ -759,7 +827,8 @@ h1, h2, h3 { text-wrap: balance; }
     $("mini-count").textContent = t.n; $("mini-count").hidden = !t.n;
     $("bar").hidden = !t.n;
     document.body.classList.toggle("has-bar", !!t.n);
-    $("bar-label").textContent = "Ver mi pedido (" + t.n + ")";
+    $("bar-label").textContent = "Ver pedido (" + t.n + ")";
+    var ct = $("cart-tile-n"); if (ct) ct.textContent = t.n ? t.n + (t.n === 1 ? " producto · " : " productos · ") + fmt(t.total) : "Vacío";
     $("bar-total").innerHTML = (t.on ? "<s>" + fmt(t.sub) + "</s>" : "") + fmt(t.total);
   }
   function renderCart() {
@@ -887,7 +956,26 @@ h1, h2, h3 { text-wrap: balance; }
     var y = a.getBoundingClientRect().top + window.pageYOffset - $("tools").offsetHeight - 4;
     if (window.pageYOffset > y || window.pageYOffset < y - 40) window.scrollTo({ top: y, behavior: "smooth" });
   }
-  function setCat(c) { state.cat = c; state.para = ""; state.sec = ""; state.aroma = ""; renderChips(); renderList(); setHash(); goList(); var ch = document.querySelector('.chip[data-cat="' + c + '"]'); if (ch && ch.scrollIntoView) ch.scrollIntoView({ block: "nearest", inline: "center" }); }
+  var homeY = 0;
+  function setCat(c, fromPop) {
+    var wasHome = isHome();
+    state.cat = c; state.para = ""; state.sec = ""; state.aroma = "";
+    renderChips(); renderList();
+    if (!fromPop && wasHome && !isHome()) { try { history.pushState({ v: 1 }, "", "#" + [HASH_WA, c].filter(Boolean).join("-")); } catch (e) {} } else setHash();
+    if (!wasHome && !isHome()) window.scrollTo(0, 0);
+  }
+  function goHome(fromPop) {
+    state.q = ""; state.ocasion = ""; $("q").value = ""; $("q-clear").hidden = true;
+    renderOcas(); setCat("all", true);
+    if (!fromPop) { try { if (history.state && history.state.v) history.back(); } catch (e) {} }
+  }
+  $("back").addEventListener("click", function () { goHome(false); });
+  window.addEventListener("scroll", function () { if (isHome() && lastHome) homeY = window.pageYOffset; }, { passive: true });
+  window.addEventListener("popstate", function () {
+    var c = "all"; (location.hash || "").replace("#", "").toLowerCase().split("-").forEach(function (pt) { if (CAT[pt]) c = pt; });
+    if (c === "all") goHome(true); else setCat(c, true);
+  });
+  $("cat-grid").addEventListener("click", function (e) { if (e.target.closest("#cart-tile")) openCart(); });
 
   $("chips").addEventListener("click", function (e) { var b = e.target.closest("[data-cat]"); if (b) setCat(b.getAttribute("data-cat")); });
   $("cat-grid").addEventListener("click", function (e) { var b = e.target.closest("[data-go]"); if (b) setCat(b.getAttribute("data-go")); });
@@ -895,7 +983,7 @@ h1, h2, h3 { text-wrap: balance; }
   $("filters").addEventListener("click", function (e) {
     var f = e.target.closest("[data-f]");
     if (f) { var d = f.getAttribute("data-f"), v = f.getAttribute("data-v"); state[d] = state[d] === v ? "" : v; renderList(); if (d === "ocasion") renderOcas(); return; }
-    if (e.target.closest("#clear-f")) { state.q = ""; state.ocasion = ""; $("q").value = ""; $("q-clear").hidden = true; setCat("all"); renderOcas(); }
+    if (e.target.closest("#clear-f")) goHome(false);
   });
   $("filters").addEventListener("change", function (e) { if (e.target.id === "sort") { state.sort = e.target.value; renderList(); } });
   var qT = null;
@@ -987,7 +1075,7 @@ h1, h2, h3 { text-wrap: balance; }
   var cred = P.filter(function (p) { return p.credito; });
   if (cred.length) $("credits").innerHTML = "<br>Fotos de referencia con licencia libre: " + cred.map(function (p) { var c = p.credito; return esc(p.nombre) + ' (<a href="' + esc(c.fuente) + '" target="_blank" rel="noopener">' + esc(c.autor) + '</a>, <a href="' + esc(c.licenciaUrl) + '" target="_blank" rel="noopener">' + esc(c.licencia) + "</a>)"; }).join(" · ") + ". Recortadas.";
   renderCatGrid(); renderOcas(); renderChips(); renderList(); syncSlots(); syncBar();
-  if (state.cat !== "all") setTimeout(goList, 60);
+  applyView();
 })();
 </script>
 </html>

@@ -31,6 +31,9 @@ window.CATALOGO = {
       { id: "proteccion", nombre: "Vidrios y protectores" },
       { id: "carga", nombre: "Cargadores y cables" },
       { id: "extras", nombre: "Extras" } ] },
+    { id: "joyeria", nombre: "Joyería y relojes", bajada: "Relojes, cadenas y pulseras", secciones: [
+      { id: "relojes", nombre: "Relojes" },
+      { id: "cadenas", nombre: "Cadenas y pulseras" } ] },
     { id: "mate", nombre: "Mate y termos", bajada: "Termos, mates y vasos" },
     { id: "otros", nombre: "Otros", bajada: "Joysticks, luces y tecnología", secciones: [
       { id: "joysticks", nombre: "Joysticks" },
@@ -114,6 +117,12 @@ window.CATALOGO = {
     { id: "hawas-glitz", cat: "perfumes", sec: "arabes", nombre: "Hawas Glitz", detalle: "Perfume 100 ml", precio: 39000, para: "ella", aroma: "dulce", foto: "hawas-glitz.webp", ocasiones: ["noche","cita","especial"] },
     { id: "hawas-ice", cat: "perfumes", sec: "arabes", nombre: "Hawas Ice", detalle: "Perfume 100 ml", precio: 34500, para: "el", aroma: "fresco", foto: "hawas-ice.webp", destacado: 9, ocasiones: ["dia","oficina","verano","regalo"] },
     { id: "hawas-kobra", cat: "perfumes", sec: "arabes", nombre: "Hawas Kobra", detalle: "Perfume 100 ml", precio: 39000, para: "el", aroma: "fresco", foto: "hawas-kobra.webp", ocasiones: ["dia","oficina"] },
+    { id: "hawas-black", cat: "perfumes", sec: "arabes", nombre: "Hawas Black", detalle: "Perfume 100 ml", precio: 39500, para: "el", aroma: "amaderado", foto: "hawas-black.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "hawas-pink", cat: "perfumes", sec: "arabes", nombre: "Hawas Pink", detalle: "Perfume 100 ml", precio: 39500, para: "ella", aroma: "dulce", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "rayhaan-elixir", cat: "perfumes", sec: "arabes", nombre: "Rayhaan Elixir", detalle: "Perfume 100 ml", precio: 32500, para: "unisex", aroma: "dulce", foto: "rayhaan-elixir.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "the-kingdom", cat: "perfumes", sec: "arabes", nombre: "Lattafa The Kingdom", detalle: "Perfume 100 ml", precio: 54500, para: "el", aroma: "amaderado", foto: "the-kingdom.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "tropical-vibes", cat: "perfumes", sec: "arabes", nombre: "Rayhaan Tropical Vibes", detalle: "Perfume 100 ml", precio: 33000, para: "unisex", aroma: "frutal", foto: "tropical-vibes.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
+    { id: "cdn-iconic-blue", cat: "perfumes", sec: "arabes", nombre: "Club de Nuit Iconic Blue", detalle: "Perfume 100 ml", precio: 43000, para: "el", aroma: "fresco", foto: "cdn-iconic-blue.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
     { id: "hawas-malibu", cat: "perfumes", sec: "arabes", nombre: "Hawas Malibu", detalle: "Perfume 100 ml", precio: 39000, para: "el", aroma: "frutal", foto: "hawas-malibu.webp", ocasiones: ["dia","oficina","cita","verano"] },
     { id: "hawas-verde", cat: "perfumes", sec: "arabes", nombre: "Hawas Verde", detalle: "Perfume 100 ml", precio: 36000, para: "el", foto: "hawas-verde.webp", ilustrativa: true, aroma: "fresco", ocasiones: ["dia", "oficina", "verano"] },
     { id: "her-confession", cat: "perfumes", sec: "arabes", nombre: "Her Confession", detalle: "Perfume 100 ml", precio: 46000, para: "ella", foto: "her-confession.webp", ilustrativa: true, aroma: "intenso", ocasiones: ["noche", "cita", "invierno", "especial"] },
@@ -170,6 +179,7 @@ window.CATALOGO = {
     { id: "le-beau", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Beau Le Parfum", detalle: "Perfume 100 ml", precio: 52000, para: "el", aroma: "dulce", foto: "le-beau.webp", ocasiones: ["noche","cita","especial","regalo"] },
     { id: "le-male-blue", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier Le Male In Blue", detalle: "Perfume 100 ml", precio: 50000, para: "el", aroma: "fresco", foto: "le-male-blue.webp", ocasiones: ["dia","oficina","noche","regalo"] },
     { id: "la-belle", cat: "perfumes", sec: "disenador", nombre: "Jean Paul La Belle", detalle: "Perfume 100 ml", precio: 49000, para: "ella", foto: "la-belle-p.webp", aroma: "dulce", ocasiones: ["dia", "noche", "cita", "invierno", "regalo"] },
+    { id: "la-belle-rosea", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Gaultier La Belle Rosea", detalle: "Perfume 100 ml", precio: 56500, para: "ella", aroma: "dulce", foto: "la-belle-rosea.webp", nuevo: true, ocasiones: ["dia","noche","regalo"] },
     { id: "le-male-elixir", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Le Male Elixir", detalle: "Perfume 100 ml", precio: 46000, para: "el", aroma: "dulce", foto: "le-male-elixir.webp", destacado: 4, ocasiones: ["noche","cita","invierno","especial","regalo"] },
     { id: "le-male-parfum", cat: "perfumes", sec: "disenador", nombre: "Jean Paul Le Male Le Parfum", detalle: "Perfume 100 ml", precio: 48000, para: "el", aroma: "intenso", foto: "le-male-parfum.webp", ocasiones: ["noche","cita","invierno","especial","regalo"] },
     { id: "la-vie", cat: "perfumes", sec: "disenador", nombre: "La Vie Est Belle", detalle: "Perfume 100 ml", precio: 29000, para: "ella", aroma: "dulce", foto: "la-vie.webp", destacado: 10, ocasiones: ["dia","noche","cita","invierno","especial","regalo"] },
@@ -313,6 +323,8 @@ window.CATALOGO = {
     { id: "jbl-go4", cat: "audio", sec: "parlantes", nombre: "JBL Go 4", detalle: "Parlante portátil", precio: 24500, foto: "jbl-go4.webp", texto: "Parlante chico con luces RGB y cordón para llevarlo a todos lados. Ideal para la mochila, la pileta o el escritorio. Bluetooth y carga por USB-C.", ocasiones: ["regalo"] },
     { id: "jbl-charge5", cat: "audio", sec: "parlantes", nombre: "JBL Charge 5", detalle: "Parlante portátil", precio: 29500, foto: "jbl-charge5.webp", texto: "El más potente de los portátiles: sonido fuerte y lleno, para fiestas o el patio. Bluetooth, entrada AUX, USB y microSD, y carga por USB-C. Colores: azul, negro y rojo.", ocasiones: ["regalo"] },
     { id: "jbl-flip5", cat: "audio", sec: "parlantes", nombre: "JBL Flip 5", detalle: "Parlante portátil", precio: 32500, foto: "jbl-flip5.webp", texto: "Parlante portátil con buen volumen y graves, de tamaño justo para juntadas. Bluetooth, entrada AUX, USB y microSD, y carga por USB-C. Trae cordón y cables. Colores: azul, camuflado, rojo y negro.", ocasiones: ["regalo"] },
+    { id: "jbl-flip7", cat: "audio", sec: "parlantes", nombre: "JBL Flip 7", detalle: "Parlante portátil", precio: 33000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "jbl-go5", cat: "audio", sec: "parlantes", nombre: "JBL Go 5", detalle: "Parlante portátil", precio: 28000, nuevo: true, ocasiones: ["regalo"] },
     { id: "noga-bt675", cat: "audio", sec: "parlantes", nombre: "Parlante Noga NG-BT675 25W", detalle: "Parlante portátil con luces", precio: 174500, texto: "Parlante Bluetooth de 25W con luces RGB en los parlantes y manija para llevarlo. Ideal para juntadas y el patio.", foto: "noga-bt675-p.webp" },
 
     // ── audio/microfonos
@@ -368,7 +380,18 @@ window.CATALOGO = {
     // ── otros/tecno
     { id: "afeitadora", cat: "otros", sec: "tecno", nombre: "Afeitadora Daling", detalle: "Afeitadora eléctrica", precio: 22500, foto: "afeitadora.webp", ilustrativa: true },
     { id: "sandisk-128", cat: "otros", sec: "tecno", nombre: "Memoria SanDisk 128 GB", detalle: "Tarjeta de memoria", precio: 28000, foto: "sandisk-128.webp", ilustrativa: true },
-    { id: "apple-watch-s2", cat: "otros", sec: "tecno", nombre: "Apple Watch Serie 2", detalle: "Reloj inteligente", precio: 38000, foto: "apple-watch-s2.webp", ocasiones: ["regalo"] },
+    { id: "bateria-solar", cat: "otros", sec: "tecno", nombre: "Batería solar", detalle: "Cargador portátil con panel solar", precio: 26500, nuevo: true },
+    { id: "apple-watch-s2", cat: "joyeria", sec: "relojes", nombre: "Apple Watch Serie 2", detalle: "Reloj inteligente", precio: 38000, foto: "apple-watch-s2.webp", ocasiones: ["regalo"] },
+    { id: "reloj-casio-black", cat: "joyeria", sec: "relojes", nombre: "Reloj Casio full black redondo", detalle: "Reloj", precio: 34000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "reloj-casio-gold", cat: "joyeria", sec: "relojes", nombre: "Reloj Casio Gold", detalle: "Reloj", precio: 34000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "reloj-casio-platinum", cat: "joyeria", sec: "relojes", nombre: "Reloj Casio platinum clásico", detalle: "Reloj", precio: 34000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "reloj-he-2606", cat: "joyeria", sec: "relojes", nombre: "Reloj HE 2606/2538", detalle: "Reloj", precio: 18000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "reloj-he-2603", cat: "joyeria", sec: "relojes", nombre: "Reloj hombre HE 2603 plateado", detalle: "Reloj", precio: 18000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "cadena-grumet", cat: "joyeria", sec: "cadenas", nombre: "Cadena grumet fina dorada", detalle: "Cadena", precio: 10000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "cadena-tourbillon", cat: "joyeria", sec: "cadenas", nombre: "Cadena tourbillon fina dorada", detalle: "Cadena", precio: 10000, nuevo: true, ocasiones: ["regalo"] },
+    { id: "pulsera-tourbillon", cat: "joyeria", sec: "cadenas", nombre: "Pulsera tourbillon gruesa dorada", detalle: "Pulsera", precio: 12500, nuevo: true, ocasiones: ["regalo"] },
+    { id: "pulsera-van-cleef", cat: "joyeria", sec: "cadenas", nombre: "Pulsera Van Cleef dorada", detalle: "Pulsera", precio: 12500, nuevo: true, ocasiones: ["regalo"] },
+    { id: "caja-cadena-dije", cat: "joyeria", sec: "cadenas", nombre: "Caja cadena + dije", detalle: "Sirve también para pulsera", precio: 5000, nuevo: true, ocasiones: ["regalo"] },
 
     // ── combos (precio cerrado: no suman para el descuento por cantidad ni se les descuenta)
     { id: "combo-perfumes", cat: "combos", sec: "combos", nombre: "Combo Valentino + Erba Pura", detalle: "Valentino Born in Roma Uomo y Xerjoff Erba Pura, 100 ml cada uno", precio: 100000, sinDescuento: true, separado: 108500, foto: "combo-perfumes.webp", ocasiones: ["especial","regalo"] },
