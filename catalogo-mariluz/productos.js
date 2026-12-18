@@ -36,10 +36,11 @@ window.CATALOGO = {
       { id: "relojes", nombre: "Relojes" },
       { id: "cadenas", nombre: "Cadenas y pulseras" } ] },
     { id: "mate", nombre: "Mate y termos", bajada: "Termos, mates y vasos" },
-    { id: "otros", nombre: "Otros", bajada: "Joysticks, luces y tecnología", secciones: [
+    { id: "otros", nombre: "Otros", bajada: "Joysticks, luces, juguetes y tecnología", secciones: [
       { id: "joysticks", nombre: "Joysticks" },
       { id: "luces", nombre: "Iluminación" },
-      { id: "tecno", nombre: "Tecnología y cuidado personal" } ] }
+      { id: "tecno", nombre: "Tecnología y cuidado personal" },
+      { id: "juguetes", nombre: "Juguetes" } ] }
   ],
 
   // Ocasiones de uso: se filtran en la portada y se muestran en cada producto
@@ -383,6 +384,7 @@ window.CATALOGO = {
     { id: "afeitadora", cat: "otros", sec: "tecno", nombre: "Afeitadora Daling", detalle: "Afeitadora eléctrica", precio: 34500, foto: "afeitadora.webp", ilustrativa: true },
     { id: "sandisk-128", cat: "otros", sec: "tecno", nombre: "Memoria SanDisk 128 GB", detalle: "Tarjeta de memoria", precio: 43000, foto: "sandisk-128.webp", ilustrativa: true },
     { id: "bateria-solar", cat: "otros", sec: "tecno", nombre: "Batería solar", detalle: "Cargador portátil con panel solar", precio: 41000, nuevo: true },
+    { id: "pistola-agua", cat: "otros", sec: "juguetes", nombre: "Pistola de agua eléctrica", detalle: "Disparo continuo con luces · Recargable · +3 años", precio: 46000, foto: "pistola-agua.webp", nuevo: true, ocasiones: ["regalo"] },
     { id: "apple-watch-s2", cat: "joyeria", sec: "relojes", nombre: "Apple Watch Serie 2", detalle: "Reloj inteligente", precio: 58500, foto: "apple-watch-s2.webp", ocasiones: ["regalo"] },
     { id: "reloj-casio-black", cat: "joyeria", sec: "relojes", nombre: "Reloj Casio full black redondo", detalle: "Reloj", precio: 52500, foto: "reloj-casio-black.webp", nuevo: true, ocasiones: ["regalo"] },
     { id: "reloj-casio-gold", cat: "joyeria", sec: "relojes", nombre: "Reloj Casio Gold", detalle: "Reloj", precio: 52500, foto: "reloj-casio-gold.webp", nuevo: true, ocasiones: ["regalo"] },
