@@ -52,6 +52,15 @@ Datos de cada vídeo en `rendimiento.json`. Para verlos: `python3 tools/rendimie
 - **El % visto no predice las visitas:** Okunoshima se vio un 165 % (en bucle) y se quedó en 465; Athos, un 54 %, y llegó a 1.503.
   Manda el título y el tema (lo que hace que alguien pare a mirarlo).
 
+## Indicios (19/12)
+- **Ojo con los títulos reales.** Tres Shorts subidos a mano el 27/11 tienen en YouTube el título por defecto
+  «27 de noviembre de 2026», no el de `publicaciones.json`: Black Friday (2y9gnmsVl1k, 1.211 visitas), Miyajima
+  (Gm8pKbUEORQ, 333) y Longyearbyen (DtU3eq9mbYQ). Así que el indicio de «pregunta / actualidad» del 4/12 no mide el
+  título: Black Friday llegó a 1.211 **sin título**, solo con el vídeo. Con títulos reales, «PROHIBIDO» sigue ganando:
+  Athos 1.515 y serpientes 1.250 frente a Okunoshima 468 y Baarle 283.
+- **Lo que frena el canal es publicar, no el contenido.** Del 30/11 al 19/12 no salió nada (vidIQ pide verificar
+  YouTube y el paquete para subir a mano sigue sin subir). Los Shorts dan 300–1.500 visitas cada uno; sin publicar no hay nada.
+
 ## Pruebas pendientes (una cada 3 Shorts)
 - [en curso] Animales con «¿Sabías que…?»: Short de la medusa inmortal (borrador del 30/11).
 - [cerrada, 4/12] Voz mexicana (es_MX «ald»): el usuario la escuchó y prefiere la de los primeros vídeos
@@ -67,3 +76,4 @@ Datos de cada vídeo en `rendimiento.json`. Para verlos: `python3 tools/rendimie
 | 27/11/2026 | 0 | Primeros vídeos programados para el 28/11 | Receta inicial (hipótesis) |
 | 30/11/2026 | 5 (capturas del usuario) | Con «PROHIBIDO» en el título: 36–46 visitas/h; sin él: 9–15. Vídeo largo: 2 visitas. Público: Argentina 30 %, EE. UU. 18 % | Regla provisional: «PROHIBIDO» en el título cuando sea verdad. Nada de referencias solo de España |
 | 04/12/2026 | 7 Shorts y 1 vídeo (analítica de vidIQ) | PROHIBIDO: 1.503 y 1.231 frente a una mediana de 332. Lanjarón («de España»): 1 visita. Black Friday (actualidad, pregunta): 1.208. Los Shorts se paran a las 48 h. Vídeo largo: 2 visitas, 7 % visto | PROHIBIDO pasa a regla; nada de «España» en el título; se comparan visitas totales; probada la voz mexicana y descartada (el usuario prefiere la original) |
+| 19/12/2026 | 8 Shorts y 1 vídeo (analítica de vidIQ, con los 20 créditos diarios) | Casi igual que el 4/12: los Shorts no crecen pasadas las 48 h (Athos 1.503 → 1.515). Vídeo largo: 3 visitas, 7 % visto. 3 Shorts tienen de título «27 de noviembre de 2026». Nada publicado desde el 30/11 | Ninguna regla nueva. Corregido el indicio de Black Friday (no tenía título). Enlace de Longyearbyen añadido |

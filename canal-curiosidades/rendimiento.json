@@ -57,6 +57,18 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
+    },
+    {
+     "fecha": "2026-12-19T08:21+00:00",
+     "horas": 503,
+     "views": 468,
+     "engagedViews": 202,
+     "averageViewPercentage": 165.22,
+     "averageViewDuration": 56,
+     "likes": 9,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
     }
    ]
   },
@@ -112,6 +124,18 @@
      "views": 1503,
      "engagedViews": 965,
      "averageViewPercentage": 53.900000000000006,
+     "averageViewDuration": 17,
+     "likes": 19,
+     "comments": 4,
+     "shares": 0,
+     "subscribersGained": 2
+    },
+    {
+     "fecha": "2026-12-19T08:21+00:00",
+     "horas": 492,
+     "views": 1515,
+     "engagedViews": 969,
+     "averageViewPercentage": 53.77000000000001,
      "averageViewDuration": 17,
      "likes": 19,
      "comments": 4,
@@ -177,6 +201,18 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
+    },
+    {
+     "fecha": "2026-12-19T08:21+00:00",
+     "horas": 479,
+     "views": 1250,
+     "engagedViews": 580,
+     "averageViewPercentage": 119.65999999999998,
+     "averageViewDuration": 38,
+     "likes": 9,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
     }
    ]
   },
@@ -233,6 +269,18 @@
      "engagedViews": 101,
      "averageViewPercentage": 52.67000000000001,
      "averageViewDuration": 18,
+     "likes": 4,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "fecha": "2026-12-19T08:21+00:00",
+     "horas": 468,
+     "views": 283,
+     "engagedViews": 102,
+     "averageViewPercentage": 53.87,
+     "averageViewDuration": 19,
      "likes": 4,
      "comments": 0,
      "shares": 0,
@@ -297,6 +345,18 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
+    },
+    {
+     "fecha": "2026-12-19T08:21+00:00",
+     "horas": 495,
+     "views": 3,
+     "engagedViews": 2,
+     "averageViewPercentage": 7.31,
+     "averageViewDuration": 29,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
     }
    ]
   },
@@ -331,6 +391,18 @@
      "views": 1208,
      "engagedViews": 463,
      "averageViewPercentage": 39.99,
+     "averageViewDuration": 15,
+     "likes": 14,
+     "comments": 0,
+     "shares": 2,
+     "subscribersGained": 1
+    },
+    {
+     "fecha": "2026-12-19T08:21+00:00",
+     "horas": 521,
+     "views": 1211,
+     "engagedViews": 464,
+     "averageViewPercentage": 40.29,
      "averageViewDuration": 15,
      "likes": 14,
      "comments": 0,
@@ -390,6 +462,18 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 2
+    },
+    {
+     "fecha": "2026-12-19T08:21+00:00",
+     "horas": 473,
+     "views": 333,
+     "engagedViews": 69,
+     "averageViewPercentage": 23.49,
+     "averageViewDuration": 15,
+     "likes": 5,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 2
     }
    ],
    "id": "2026-11-27-s02-miyajima",
@@ -442,8 +526,33 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
+    },
+    {
+     "fecha": "2026-12-19T08:21+00:00",
+     "views": 22,
+     "engagedViews": 5,
+     "averageViewPercentage": 55.2,
+     "averageViewDuration": 20,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
     }
-   ]
+   ],
+   "id": "2026-11-27-longyearbyen",
+   "formato": "short",
+   "titulo": "Short de Longyearbyen",
+   "publicado": "2026-11-27",
+   "rasgos": {
+    "categoria": "lugares",
+    "gancho": "afirmación",
+    "gancho_texto": "En este pueblo de Noruega no te puedes morir. Y tampoco puedes nacer.",
+    "titulo_emoji": false,
+    "titulo_prohibido": false,
+    "hora": "?",
+    "duracion_s": 37.5,
+    "tramo_duracion": ">=35 s"
+   }
   },
   "j6sG7tIasSU": {
    "youtube": "j6sG7tIasSU",
@@ -493,6 +602,18 @@
      "engagedViews": 1,
      "averageViewPercentage": 91.45,
      "averageViewDuration": 32,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "fecha": "2026-12-19T08:21+00:00",
+     "horas": 444,
+     "views": 4,
+     "engagedViews": 3,
+     "averageViewPercentage": 71,
+     "averageViewDuration": 24,
      "likes": 0,
      "comments": 0,
      "shares": 0,
